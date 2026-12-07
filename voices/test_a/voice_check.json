@@ -2,26 +2,31 @@
   "status": "review",
   "expected_word_count": 18,
   "transcribed_word_count": 20,
-  "substitutions": 15,
-  "deletions": 0,
-  "insertions": 2,
-  "error_count": 17,
-  "word_error_rate": 0.9444,
-  "transcript": "Unin gaia se adi edi. Tig ad mesleşti. Bu maglubiyet emes. Galabe tagde, bagde wa kshlaxte. Tagri yal uzak balad.",
+  "substitutions": 14,
+  "deletions": 1,
+  "insertions": 3,
+  "error_count": 18,
+  "word_error_rate": 1.0,
+  "transcript": "Un im gaia se adi edi. Tig at mesleshti. Bu maglubiet emes. Gelabetagde, bagde wa kshlaqde. Tagri yal uzak balad.",
   "differences": [
     {
       "type": "different",
       "expected": "Uning",
-      "heard": "Unin"
+      "heard": "Un"
     },
     {
       "type": "different",
       "expected": "g'oyasi",
-      "heard": "gaia"
+      "heard": "im"
     },
     {
       "type": "different",
       "expected": "oddiy",
+      "heard": "gaia"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "se"
     },
     {
@@ -32,17 +37,17 @@
     {
       "type": "different",
       "expected": "o'tmaslashdi",
-      "heard": "ad"
+      "heard": "at"
     },
     {
       "type": "extra",
       "expected": "",
-      "heard": "mesleşti"
+      "heard": "mesleshti"
     },
     {
       "type": "different",
       "expected": "mag'lubiyat",
-      "heard": "maglubiyet"
+      "heard": "maglubiet"
     },
     {
       "type": "different",
@@ -52,47 +57,47 @@
     {
       "type": "different",
       "expected": "G'alaba",
-      "heard": "Galabe"
+      "heard": "Gelabetagde"
     },
     {
       "type": "different",
       "expected": "tog'da",
-      "heard": "tagde"
-    },
-    {
-      "type": "different",
-      "expected": "bog'da",
       "heard": "bagde"
     },
     {
       "type": "different",
-      "expected": "va",
+      "expected": "bog'da",
       "heard": "wa"
     },
     {
       "type": "different",
-      "expected": "qishloqda",
-      "heard": "kshlaxte"
+      "expected": "va",
+      "heard": "kshlaqde"
     },
     {
       "type": "different",
-      "expected": "To'g'ri",
+      "expected": "qishloqda",
       "heard": "Tagri"
     },
     {
       "type": "different",
-      "expected": "yo'l",
+      "expected": "To'g'ri",
       "heard": "yal"
     },
     {
       "type": "different",
-      "expected": "uzoq",
+      "expected": "yo'l",
       "heard": "uzak"
     },
     {
       "type": "different",
-      "expected": "bo'ladi",
+      "expected": "uzoq",
       "heard": "balad"
+    },
+    {
+      "type": "missing",
+      "expected": "bo'ladi",
+      "heard": ""
     }
   ],
   "voice": "test_a",

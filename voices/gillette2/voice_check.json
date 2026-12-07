@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 98,
-  "transcribed_word_count": 101,
+  "transcribed_word_count": 99,
   "substitutions": 77,
   "deletions": 0,
-  "insertions": 3,
-  "error_count": 80,
-  "word_error_rate": 0.8163,
-  "transcript": "Ellik bitti. Brenchi ile bu adam ategi Ellik bitti ustare sa atti. Kendi ile ise toxan mindan artiq. Khande kliq. Bir min tokkiz yüz üçünchi ile. Kin cillet yengi ustare chqardi. Goyasi adi edi, destas qaladi, tifi almashadi. Tif utmas laxdi me? Taşlaisiz vayengisini koyasiz. Lekin brenchi ile uni deyarli hec kim almadi. Ellik bitti ustare wa bir yuz altmiş sekiste tig. Deyarli hec nerse. Cillet tohtamadi. Bir ile utip sa tu toxan mindan artiq ustare wa bir yuz yigirme uch mindan artiq tighi yetti. Yaman başlanis hale maqlubiyet emes. Bazan bazarge vaxt kerek. Siz necchenchi urinişte taslim bolgensiz. Izakhti yazin.",
+  "insertions": 1,
+  "error_count": 78,
+  "word_error_rate": 0.7959,
+  "transcript": "Ellik bitti. Brenchi ile bu adam ategi ellik bitti ustare sa atti. Kendi ile ise toxan mindan artiq. Khande kliq. Birmin tokkiz yüz üçünchi ile. Kin cillet yengi ustare chqardi. Goyasi addi edi, destas qaladi, tifi almashadi. Tif utmas laxdi me? Taşlaisiz vayengisini koyasiz. Lekin brenchi ile uni deyarli hec kim almadi. Ellik bitti ustare wa bir yuz altmish sekkisti tiq. Deyarli hec narsa. Cillet tohtamadi. Bir ile utip sa toxan mindan artiq ustare wa bir yuz iigirme uch mindan artiq tiqge ikti. Yaman başlanis hale maqlubiyat emas. Bazan bazarge vaxt kerek. Siz nechenchi urinişte taslim bolgansiz. Izakta yazin.",
   "differences": [
     {
       "type": "different",
@@ -90,14 +90,14 @@
       "heard": "Khande"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "Bir",
       "heard": "kliq"
     },
     {
       "type": "different",
       "expected": "ming",
-      "heard": "min"
+      "heard": "Birmin"
     },
     {
       "type": "different",
@@ -152,7 +152,7 @@
     {
       "type": "different",
       "expected": "oddiy",
-      "heard": "adi"
+      "heard": "addi"
     },
     {
       "type": "different",
@@ -242,22 +242,22 @@
     {
       "type": "different",
       "expected": "oltmish",
-      "heard": "altmiş"
+      "heard": "altmish"
     },
     {
       "type": "different",
       "expected": "sakkizta",
-      "heard": "sekiste"
+      "heard": "sekkisti"
+    },
+    {
+      "type": "different",
+      "expected": "tig",
+      "heard": "tiq"
     },
     {
       "type": "different",
       "expected": "hech",
       "heard": "hec"
-    },
-    {
-      "type": "different",
-      "expected": "narsa",
-      "heard": "nerse"
     },
     {
       "type": "different",
@@ -287,37 +287,32 @@
     {
       "type": "different",
       "expected": "to'qson",
-      "heard": "tu"
-    },
-    {
-      "type": "different",
-      "expected": "mingdan",
       "heard": "toxan"
     },
     {
       "type": "different",
-      "expected": "ortiq",
+      "expected": "mingdan",
       "heard": "mindan"
     },
     {
       "type": "different",
-      "expected": "ustara",
+      "expected": "ortiq",
       "heard": "artiq"
     },
     {
       "type": "different",
-      "expected": "va",
+      "expected": "ustara",
       "heard": "ustare"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "va",
       "heard": "wa"
     },
     {
       "type": "different",
       "expected": "yigirma",
-      "heard": "yigirme"
+      "heard": "iigirme"
     },
     {
       "type": "different",
@@ -332,12 +327,12 @@
     {
       "type": "different",
       "expected": "tig'ga",
-      "heard": "tighi"
+      "heard": "tiqge"
     },
     {
       "type": "different",
       "expected": "yetdi",
-      "heard": "yetti"
+      "heard": "ikti"
     },
     {
       "type": "different",
@@ -357,12 +352,7 @@
     {
       "type": "different",
       "expected": "mag'lubiyat",
-      "heard": "maqlubiyet"
-    },
-    {
-      "type": "different",
-      "expected": "emas",
-      "heard": "emes"
+      "heard": "maqlubiyat"
     },
     {
       "type": "different",
@@ -387,7 +377,7 @@
     {
       "type": "different",
       "expected": "nechanchi",
-      "heard": "necchenchi"
+      "heard": "nechenchi"
     },
     {
       "type": "different",
@@ -397,12 +387,12 @@
     {
       "type": "different",
       "expected": "bo'lgansiz",
-      "heard": "bolgensiz"
+      "heard": "bolgansiz"
     },
     {
       "type": "different",
       "expected": "Izohda",
-      "heard": "Izakhti"
+      "heard": "Izakta"
     },
     {
       "type": "different",

@@ -1,0 +1,314 @@
+{
+  "status": "review",
+  "expected_word_count": 67,
+  "transcribed_word_count": 72,
+  "substitutions": 52,
+  "deletions": 1,
+  "insertions": 6,
+  "error_count": 59,
+  "word_error_rate": 0.8806,
+  "transcript": "Un yakin nun, kareis qe organiyat qanlarnin kope shui irde adeshad. Qaida adi, sos undash bilan tugese, un va ii un li bilan tugese, nun va gya. Masalan janun, chunki ja un li bilan tugaid. Iroma, chunki irom undash bilan tugaid. Endesis item, mun sosige kaise bere koshilad. Jawabne izahke yazing. Kanalge abun e boling, video ge like basing. Gotop telegram dahambar. Gotop it uz bad va i dali bolse saklab ku'in.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "yoki",
+      "heard": "yakin"
+    },
+    {
+      "type": "different",
+      "expected": "Koreyscha",
+      "heard": "kareis"
+    },
+    {
+      "type": "different",
+      "expected": "o'rganayotganlarning",
+      "heard": "qe"
+    },
+    {
+      "type": "different",
+      "expected": "ko'pi",
+      "heard": "organiyat"
+    },
+    {
+      "type": "different",
+      "expected": "shu",
+      "heard": "qanlarnin"
+    },
+    {
+      "type": "different",
+      "expected": "yerda",
+      "heard": "kope"
+    },
+    {
+      "type": "different",
+      "expected": "adashadi",
+      "heard": "shui"
+    },
+    {
+      "type": "different",
+      "expected": "Qoida",
+      "heard": "irde"
+    },
+    {
+      "type": "different",
+      "expected": "oddiy",
+      "heard": "adeshad"
+    },
+    {
+      "type": "different",
+      "expected": "So'z",
+      "heard": "Qaida"
+    },
+    {
+      "type": "different",
+      "expected": "undosh",
+      "heard": "adi"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "sos"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "undash"
+    },
+    {
+      "type": "different",
+      "expected": "tugasa",
+      "heard": "tugese"
+    },
+    {
+      "type": "different",
+      "expected": "i",
+      "heard": "ii"
+    },
+    {
+      "type": "different",
+      "expected": "Unli",
+      "heard": "un"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "li"
+    },
+    {
+      "type": "different",
+      "expected": "tugasa",
+      "heard": "tugese"
+    },
+    {
+      "type": "different",
+      "expected": "ga",
+      "heard": "gya"
+    },
+    {
+      "type": "different",
+      "expected": "jonun",
+      "heard": "janun"
+    },
+    {
+      "type": "different",
+      "expected": "jo",
+      "heard": "ja"
+    },
+    {
+      "type": "different",
+      "expected": "unli",
+      "heard": "un"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "li"
+    },
+    {
+      "type": "different",
+      "expected": "tugaydi",
+      "heard": "tugaid"
+    },
+    {
+      "type": "different",
+      "expected": "Irumi",
+      "heard": "Iroma"
+    },
+    {
+      "type": "different",
+      "expected": "irum",
+      "heard": "irom"
+    },
+    {
+      "type": "different",
+      "expected": "undosh",
+      "heard": "undash"
+    },
+    {
+      "type": "different",
+      "expected": "tugaydi",
+      "heard": "tugaid"
+    },
+    {
+      "type": "different",
+      "expected": "Endi",
+      "heard": "Endesis"
+    },
+    {
+      "type": "different",
+      "expected": "siz",
+      "heard": "item"
+    },
+    {
+      "type": "different",
+      "expected": "ayting",
+      "heard": "mun"
+    },
+    {
+      "type": "different",
+      "expected": "mul",
+      "heard": "sosige"
+    },
+    {
+      "type": "different",
+      "expected": "so'ziga",
+      "heard": "kaise"
+    },
+    {
+      "type": "different",
+      "expected": "qaysi",
+      "heard": "bere"
+    },
+    {
+      "type": "different",
+      "expected": "biri",
+      "heard": "koshilad"
+    },
+    {
+      "type": "different",
+      "expected": "qo'shiladi",
+      "heard": "Jawabne"
+    },
+    {
+      "type": "different",
+      "expected": "Javobni",
+      "heard": "izahke"
+    },
+    {
+      "type": "different",
+      "expected": "izohga",
+      "heard": "yazing"
+    },
+    {
+      "type": "different",
+      "expected": "yozing",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "abun"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "boling"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "video"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "ge"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
+      "heard": "basing"
+    },
+    {
+      "type": "different",
+      "expected": "Topic",
+      "heard": "Gotop"
+    },
+    {
+      "type": "different",
+      "expected": "Telegramda",
+      "heard": "telegram"
+    },
+    {
+      "type": "different",
+      "expected": "ham",
+      "heard": "dahambar"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "Gotop"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
+      "heard": "it"
+    },
+    {
+      "type": "missing",
+      "expected": "Topic",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "bot",
+      "heard": "bad"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "va"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "i"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "dali"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "bolse"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "saklab"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "ku'in"
+    }
+  ],
+  "voice": "d7_gotopic",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}
