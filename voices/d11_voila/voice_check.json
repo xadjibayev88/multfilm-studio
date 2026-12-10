@@ -1,0 +1,234 @@
+{
+  "status": "review",
+  "expected_word_count": 46,
+  "transcribed_word_count": 50,
+  "substitutions": 37,
+  "deletions": 1,
+  "insertions": 5,
+  "error_count": 43,
+  "word_error_rate": 0.9348,
+  "transcript": "Fransus qe o revar nmhe digan. Uchde variant salam hayr yaki rahmat. Jawabing izne izahke yazin qein teksherin. Tugurisi hayr. O revar yane yane korushkun qe. Salam ese banjur. Rahmat mersi. Kanalge abun e bolin video ge like basin. Vaila ilavasi telegramda ham bar, vaila ebat faydali bolsa saklap qoyin.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Fransuzcha",
+      "heard": "Fransus"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "qe"
+    },
+    {
+      "type": "different",
+      "expected": "revuar",
+      "heard": "revar"
+    },
+    {
+      "type": "different",
+      "expected": "nima",
+      "heard": "nmhe"
+    },
+    {
+      "type": "different",
+      "expected": "degani",
+      "heard": "digan"
+    },
+    {
+      "type": "different",
+      "expected": "Uchta",
+      "heard": "Uchde"
+    },
+    {
+      "type": "different",
+      "expected": "salom",
+      "heard": "salam"
+    },
+    {
+      "type": "different",
+      "expected": "xayr",
+      "heard": "hayr"
+    },
+    {
+      "type": "different",
+      "expected": "yoki",
+      "heard": "yaki"
+    },
+    {
+      "type": "different",
+      "expected": "Javobingizni",
+      "heard": "Jawabing"
+    },
+    {
+      "type": "different",
+      "expected": "izohga",
+      "heard": "izne"
+    },
+    {
+      "type": "different",
+      "expected": "yozing",
+      "heard": "izahke"
+    },
+    {
+      "type": "different",
+      "expected": "keyin",
+      "heard": "yazin"
+    },
+    {
+      "type": "different",
+      "expected": "tekshiring",
+      "heard": "qein"
+    },
+    {
+      "type": "different",
+      "expected": "To'g'risi",
+      "heard": "teksherin"
+    },
+    {
+      "type": "different",
+      "expected": "xayr",
+      "heard": "Tugurisi"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "hayr"
+    },
+    {
+      "type": "different",
+      "expected": "revuar",
+      "heard": "revar"
+    },
+    {
+      "type": "different",
+      "expected": "ya'ni",
+      "heard": "yane"
+    },
+    {
+      "type": "different",
+      "expected": "yana",
+      "heard": "yane"
+    },
+    {
+      "type": "different",
+      "expected": "ko'rishguncha",
+      "heard": "korushkun"
+    },
+    {
+      "type": "different",
+      "expected": "Salom",
+      "heard": "qe"
+    },
+    {
+      "type": "different",
+      "expected": "esa",
+      "heard": "Salam"
+    },
+    {
+      "type": "different",
+      "expected": "bonjur",
+      "heard": "ese"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "banjur"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "abun"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "bolin"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "video"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "ge"
+    },
+    {
+      "type": "different",
+      "expected": "Voila",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "ilovasi",
+      "heard": "basin"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Vaila"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "ilavasi"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "Voila",
+      "heard": "vaila"
+    },
+    {
+      "type": "different",
+      "expected": "AI",
+      "heard": "ebat"
+    },
+    {
+      "type": "different",
+      "expected": "bot",
+      "heard": "faydali"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "bolsa"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "saklap"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "qoyin"
+    },
+    {
+      "type": "missing",
+      "expected": "qo'ying",
+      "heard": ""
+    }
+  ],
+  "voice": "d11_voila",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}

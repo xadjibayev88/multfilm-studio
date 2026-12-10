@@ -1,0 +1,334 @@
+{
+  "status": "review",
+  "expected_word_count": 68,
+  "transcribed_word_count": 74,
+  "substitutions": 55,
+  "deletions": 1,
+  "insertions": 7,
+  "error_count": 63,
+  "word_error_rate": 0.9265,
+  "transcript": "Nar staplaas ke yakinlashdi. Stopna uzakrakka surasiz me? Bu trader larnin enqup uchraydigan hatası. Staplaas savdadan aldan, savuk bashta qoyladi. Unhe zarar tamange surush rejjane buzadi. Kicik zarar kette zarar geaylenadi. Qaida adi, stopna zarar tamange hech kachansur main. Fakat fayde tamange khmae uchun. Kanalge abun e bolin, video ge like basin. Apextradi ir telegramda ham bar, Apextradi uz bot fayda li bolsa, sakh lab qoyin. Savdoh hafli, fakat yukochke tayorma ablaq belan ishlayn.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Narx",
+      "heard": "Nar"
+    },
+    {
+      "type": "different",
+      "expected": "stop-lossga",
+      "heard": "staplaas"
+    },
+    {
+      "type": "different",
+      "expected": "yaqinlashdi",
+      "heard": "ke"
+    },
+    {
+      "type": "different",
+      "expected": "Stopni",
+      "heard": "yakinlashdi"
+    },
+    {
+      "type": "different",
+      "expected": "uzoqroqqa",
+      "heard": "Stopna"
+    },
+    {
+      "type": "different",
+      "expected": "surasizmi",
+      "heard": "uzakrakka"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "surasiz"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "me"
+    },
+    {
+      "type": "different",
+      "expected": "treyderlarning",
+      "heard": "trader"
+    },
+    {
+      "type": "different",
+      "expected": "eng",
+      "heard": "larnin"
+    },
+    {
+      "type": "different",
+      "expected": "ko'p",
+      "heard": "enqup"
+    },
+    {
+      "type": "different",
+      "expected": "xatosi",
+      "heard": "hatası"
+    },
+    {
+      "type": "different",
+      "expected": "Stop-loss",
+      "heard": "Staplaas"
+    },
+    {
+      "type": "different",
+      "expected": "savdodan",
+      "heard": "savdadan"
+    },
+    {
+      "type": "different",
+      "expected": "oldin",
+      "heard": "aldan"
+    },
+    {
+      "type": "different",
+      "expected": "sovuq",
+      "heard": "savuk"
+    },
+    {
+      "type": "different",
+      "expected": "boshda",
+      "heard": "bashta"
+    },
+    {
+      "type": "different",
+      "expected": "qo'yiladi",
+      "heard": "qoyladi"
+    },
+    {
+      "type": "different",
+      "expected": "Uni",
+      "heard": "Unhe"
+    },
+    {
+      "type": "different",
+      "expected": "tomonga",
+      "heard": "tamange"
+    },
+    {
+      "type": "different",
+      "expected": "surish",
+      "heard": "surush"
+    },
+    {
+      "type": "different",
+      "expected": "rejani",
+      "heard": "rejjane"
+    },
+    {
+      "type": "different",
+      "expected": "kichik",
+      "heard": "Kicik"
+    },
+    {
+      "type": "different",
+      "expected": "katta",
+      "heard": "kette"
+    },
+    {
+      "type": "different",
+      "expected": "zararga",
+      "heard": "zarar"
+    },
+    {
+      "type": "different",
+      "expected": "aylanadi",
+      "heard": "geaylenadi"
+    },
+    {
+      "type": "different",
+      "expected": "Qoida",
+      "heard": "Qaida"
+    },
+    {
+      "type": "different",
+      "expected": "oddiy",
+      "heard": "adi"
+    },
+    {
+      "type": "different",
+      "expected": "stopni",
+      "heard": "stopna"
+    },
+    {
+      "type": "different",
+      "expected": "tomonga",
+      "heard": "tamange"
+    },
+    {
+      "type": "different",
+      "expected": "qachon",
+      "heard": "kachansur"
+    },
+    {
+      "type": "different",
+      "expected": "surmang",
+      "heard": "main"
+    },
+    {
+      "type": "different",
+      "expected": "Faqat",
+      "heard": "Fakat"
+    },
+    {
+      "type": "different",
+      "expected": "foyda",
+      "heard": "fayde"
+    },
+    {
+      "type": "different",
+      "expected": "tomonga",
+      "heard": "tamange"
+    },
+    {
+      "type": "different",
+      "expected": "himoya",
+      "heard": "khmae"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "abun"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "bolin"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "video"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "ge"
+    },
+    {
+      "type": "different",
+      "expected": "ApexTrader",
+      "heard": "like"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "basin"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Apextradi"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "ir"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "Apex",
+      "heard": "Apextradi"
+    },
+    {
+      "type": "missing",
+      "expected": "Trade",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "fayda"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "li"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "bolsa"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "sakh"
+    },
+    {
+      "type": "different",
+      "expected": "Savdo",
+      "heard": "lab"
+    },
+    {
+      "type": "different",
+      "expected": "xavfli",
+      "heard": "qoyin"
+    },
+    {
+      "type": "different",
+      "expected": "faqat",
+      "heard": "Savdoh"
+    },
+    {
+      "type": "different",
+      "expected": "yo'qotishga",
+      "heard": "hafli"
+    },
+    {
+      "type": "different",
+      "expected": "tayyor",
+      "heard": "fakat"
+    },
+    {
+      "type": "different",
+      "expected": "mablag",
+      "heard": "yukochke"
+    },
+    {
+      "type": "different",
+      "expected": "bilan",
+      "heard": "tayorma"
+    },
+    {
+      "type": "different",
+      "expected": "ishlang",
+      "heard": "ablaq"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "belan"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "ishlayn"
+    }
+  ],
+  "voice": "d11_apex",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}

@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 67,
-  "transcribed_word_count": 72,
-  "substitutions": 52,
-  "deletions": 1,
-  "insertions": 6,
-  "error_count": 59,
-  "word_error_rate": 0.8806,
-  "transcript": "Un yakin nun, kareis qe organiyat qanlarnin kope shui irde adeshad. Qaida adi, sos undash bilan tugese, un va ii un li bilan tugese, nun va gya. Masalan janun, chunki ja un li bilan tugaid. Iroma, chunki irom undash bilan tugaid. Endesis item, mun sosige kaise bere koshilad. Jawabne izahke yazing. Kanalge abun e boling, video ge like basing. Gotop telegram dahambar. Gotop it uz bad va i dali bolse saklab ku'in.",
+  "transcribed_word_count": 73,
+  "substitutions": 51,
+  "deletions": 2,
+  "insertions": 8,
+  "error_count": 61,
+  "word_error_rate": 0.9104,
+  "transcript": "Un yakin nun, kareis che organiyat kenlarnin kope shui irde adeshad. Qaida adi, sos undash bilan tuge se, un va ii un li bilan tuge se, nun va gya. Masalan janun, chunki ja un li bilan tuge id. Iroma, chunki irom undash bilan tuge id. Endesis item, mun sosige kaise bere koshilad. Jawabne izahke yazing. Kanalge abune boling, videoge like basing. Gotop telegram dahambar. Gotop id uz bad vaida li bulse saklab ku'in.",
   "differences": [
     {
       "type": "different",
@@ -22,7 +22,7 @@
     {
       "type": "different",
       "expected": "o'rganayotganlarning",
-      "heard": "qe"
+      "heard": "che"
     },
     {
       "type": "different",
@@ -32,7 +32,7 @@
     {
       "type": "different",
       "expected": "shu",
-      "heard": "qanlarnin"
+      "heard": "kenlarnin"
     },
     {
       "type": "different",
@@ -77,7 +77,12 @@
     {
       "type": "different",
       "expected": "tugasa",
-      "heard": "tugese"
+      "heard": "tuge"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "se"
     },
     {
       "type": "different",
@@ -97,7 +102,12 @@
     {
       "type": "different",
       "expected": "tugasa",
-      "heard": "tugese"
+      "heard": "tuge"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "se"
     },
     {
       "type": "different",
@@ -127,11 +137,16 @@
     {
       "type": "different",
       "expected": "tugaydi",
-      "heard": "tugaid"
+      "heard": "tuge"
     },
     {
       "type": "different",
       "expected": "Irumi",
+      "heard": "id"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "Iroma"
     },
     {
@@ -147,72 +162,72 @@
     {
       "type": "different",
       "expected": "tugaydi",
-      "heard": "tugaid"
+      "heard": "tuge"
     },
     {
       "type": "different",
       "expected": "Endi",
-      "heard": "Endesis"
+      "heard": "id"
     },
     {
       "type": "different",
       "expected": "siz",
-      "heard": "item"
+      "heard": "Endesis"
     },
     {
       "type": "different",
       "expected": "ayting",
-      "heard": "mun"
+      "heard": "item"
     },
     {
       "type": "different",
       "expected": "mul",
-      "heard": "sosige"
+      "heard": "mun"
     },
     {
       "type": "different",
       "expected": "so'ziga",
-      "heard": "kaise"
+      "heard": "sosige"
     },
     {
       "type": "different",
       "expected": "qaysi",
-      "heard": "bere"
+      "heard": "kaise"
     },
     {
       "type": "different",
       "expected": "biri",
-      "heard": "koshilad"
+      "heard": "bere"
     },
     {
       "type": "different",
       "expected": "qo'shiladi",
-      "heard": "Jawabne"
+      "heard": "koshilad"
     },
     {
       "type": "different",
       "expected": "Javobni",
-      "heard": "izahke"
+      "heard": "Jawabne"
     },
     {
       "type": "different",
       "expected": "izohga",
-      "heard": "yazing"
+      "heard": "izahke"
     },
     {
       "type": "different",
       "expected": "yozing",
-      "heard": "Kanalge"
+      "heard": "yazing"
     },
     {
       "type": "different",
       "expected": "Kanalga",
-      "heard": "abun"
+      "heard": "Kanalge"
     },
     {
       "type": "different",
       "expected": "obuna",
-      "heard": "e"
+      "heard": "abune"
     },
     {
       "type": "different",
@@ -222,47 +237,47 @@
     {
       "type": "different",
       "expected": "videoga",
-      "heard": "video"
+      "heard": "videoge"
     },
     {
       "type": "different",
       "expected": "layk",
-      "heard": "ge"
-    },
-    {
-      "type": "different",
-      "expected": "bosing",
       "heard": "like"
     },
     {
       "type": "different",
-      "expected": "Go",
+      "expected": "bosing",
       "heard": "basing"
     },
     {
       "type": "different",
-      "expected": "Topic",
+      "expected": "Go",
       "heard": "Gotop"
     },
     {
       "type": "different",
-      "expected": "Telegramda",
+      "expected": "Topic",
       "heard": "telegram"
     },
     {
       "type": "different",
-      "expected": "ham",
+      "expected": "Telegramda",
       "heard": "dahambar"
     },
     {
       "type": "different",
-      "expected": "bor",
+      "expected": "ham",
       "heard": "Gotop"
     },
     {
       "type": "different",
+      "expected": "bor",
+      "heard": "id"
+    },
+    {
+      "type": "missing",
       "expected": "Go",
-      "heard": "it"
+      "heard": ""
     },
     {
       "type": "missing",
@@ -277,26 +292,21 @@
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "va"
+      "heard": "vaida"
     },
     {
       "type": "different",
       "expected": "bo'lsa",
-      "heard": "i"
+      "heard": "li"
     },
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "dali"
+      "heard": "bulse"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "bolse"
-    },
-    {
-      "type": "extra",
-      "expected": "",
       "heard": "saklab"
     },
     {
