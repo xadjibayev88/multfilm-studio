@@ -7,7 +7,7 @@
   "insertions": 2,
   "error_count": 47,
   "word_error_rate": 0.94,
-  "transcript": "Fransus izge merti desa nimadeb jawab berasis. Uchda variant, pardan, bansair yaqi deriyin. Jawabing izne izahke yazin, qeyin tekshirin. Tugurase deriyin. Yana arzemaid. Pardan, kech rasis degene. Bansair isa hayirli kech. Kanalge abun e bolin, videoge like basin. Vaila ila vasi telegramda ham bar, vaila ebat faydali bolsa saklap qoyin.",
+  "transcript": "Fransus izge merti desa nimadep jawab berasis. Uchda variant, pardan bansair yaki deriyin. Jawabing izne izahke yazin, qeyn tekshirin. Toghurese deriyin. Yane arzemaid. Pardan kech rasis degan. Bansair isa hayrli kech. Kanalge abun e bolin, videoge like basin. Vaila ila vasi telegramda ham bar, vaila ebat faydali bolse saklap qoyin.",
   "differences": [
     {
       "type": "different",
@@ -27,7 +27,7 @@
     {
       "type": "different",
       "expected": "nima",
-      "heard": "nimadeb"
+      "heard": "nimadep"
     },
     {
       "type": "different",
@@ -62,7 +62,7 @@
     {
       "type": "different",
       "expected": "yoki",
-      "heard": "yaqi"
+      "heard": "yaki"
     },
     {
       "type": "different",
@@ -92,7 +92,7 @@
     {
       "type": "different",
       "expected": "keyin",
-      "heard": "qeyin"
+      "heard": "qeyn"
     },
     {
       "type": "different",
@@ -102,7 +102,7 @@
     {
       "type": "different",
       "expected": "To'g'risi",
-      "heard": "Tugurase"
+      "heard": "Toghurese"
     },
     {
       "type": "different",
@@ -112,7 +112,7 @@
     {
       "type": "different",
       "expected": "rien",
-      "heard": "Yana"
+      "heard": "Yane"
     },
     {
       "type": "different",
@@ -137,7 +137,7 @@
     {
       "type": "different",
       "expected": "degani",
-      "heard": "degene"
+      "heard": "degan"
     },
     {
       "type": "different",
@@ -152,7 +152,7 @@
     {
       "type": "different",
       "expected": "xayrli",
-      "heard": "hayirli"
+      "heard": "hayrli"
     },
     {
       "type": "different",
@@ -227,7 +227,7 @@
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "bolsa"
+      "heard": "bolse"
     },
     {
       "type": "different",

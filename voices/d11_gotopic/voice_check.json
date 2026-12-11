@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 63,
-  "transcribed_word_count": 67,
-  "substitutions": 60,
+  "transcribed_word_count": 70,
+  "substitutions": 59,
   "deletions": 0,
-  "insertions": 4,
-  "error_count": 64,
-  "word_error_rate": 1.0159,
-  "transcript": "Qareis che hayalashu de iqil gap bar, an yankhe gasia wa an yankhe gyesia. Farka nimada. Gyesia yane yaxsha bari. Bune kitayatken adamgha ihtasis. Gyesia yane yaxsha qaling. Bune o zingis kitayatken de qaleyatken adamgha ihtasis. Endasis ihting mehmandan u yngizge qaityapsis. Mez banghe qaisi buren ihtasis. Jawabne izahke yazing. Kanalge abune boling videoge like basing. Gotop telegram dahambar. Gotop it uz bat fajdali bolssa saklap kwen.",
+  "insertions": 7,
+  "error_count": 66,
+  "word_error_rate": 1.0476,
+  "transcript": "Qareis che hayalashu de iqil gap bar, annyanke gasia wa annyanke gyesia. Farka nimada. Gyesia yane yaxsha bari. Bune keteyatken adamgha ihtasis. Gyesia yane yaxsha qaling. Bune o zingis keteyatken de qaleyatken adamgha ihtasis. Endasis ihting mehmandan u yngizge qait yapsis. Mez bangi qaisi buren ihtasis. Jawabne izahke yazing. Kanalge abune boling videoge like basing. Gha top telegram de hambar. Gha top it uz bad fayda li bolsa saqlab qoyin.",
   "differences": [
     {
       "type": "different",
@@ -42,41 +42,31 @@
     {
       "type": "different",
       "expected": "Annyonghi",
-      "heard": "an"
+      "heard": "annyanke"
     },
     {
       "type": "different",
       "expected": "gaseyo",
-      "heard": "yankhe"
-    },
-    {
-      "type": "different",
-      "expected": "va",
       "heard": "gasia"
     },
     {
       "type": "different",
-      "expected": "annyonghi",
+      "expected": "va",
       "heard": "wa"
     },
     {
       "type": "different",
+      "expected": "annyonghi",
+      "heard": "annyanke"
+    },
+    {
+      "type": "different",
       "expected": "gyeseyo",
-      "heard": "an"
+      "heard": "gyesia"
     },
     {
       "type": "different",
       "expected": "Farqi",
-      "heard": "yankhe"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "gyesia"
-    },
-    {
-      "type": "extra",
-      "expected": "",
       "heard": "Farka"
     },
     {
@@ -107,7 +97,7 @@
     {
       "type": "different",
       "expected": "ketayotgan",
-      "heard": "kitayatken"
+      "heard": "keteyatken"
     },
     {
       "type": "different",
@@ -157,7 +147,7 @@
     {
       "type": "different",
       "expected": "qolayotgan",
-      "heard": "kitayatken"
+      "heard": "keteyatken"
     },
     {
       "type": "different",
@@ -207,97 +197,117 @@
     {
       "type": "different",
       "expected": "qaysi",
-      "heard": "qaityapsis"
+      "heard": "qait"
     },
     {
       "type": "different",
       "expected": "birini",
-      "heard": "Mez"
+      "heard": "yapsis"
     },
     {
       "type": "different",
       "expected": "aytasiz",
-      "heard": "banghe"
+      "heard": "Mez"
     },
     {
       "type": "different",
       "expected": "Javobni",
-      "heard": "qaisi"
+      "heard": "bangi"
     },
     {
       "type": "different",
       "expected": "izohga",
-      "heard": "buren"
+      "heard": "qaisi"
     },
     {
       "type": "different",
       "expected": "yozing",
-      "heard": "ihtasis"
+      "heard": "buren"
     },
     {
       "type": "different",
       "expected": "Kanalga",
-      "heard": "Jawabne"
+      "heard": "ihtasis"
     },
     {
       "type": "different",
       "expected": "obuna",
-      "heard": "izahke"
+      "heard": "Jawabne"
     },
     {
       "type": "different",
       "expected": "bo'ling",
-      "heard": "yazing"
+      "heard": "izahke"
     },
     {
       "type": "different",
       "expected": "videoga",
-      "heard": "Kanalge"
+      "heard": "yazing"
     },
     {
       "type": "different",
       "expected": "layk",
-      "heard": "abune"
+      "heard": "Kanalge"
     },
     {
       "type": "different",
       "expected": "bosing",
+      "heard": "abune"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
       "heard": "boling"
     },
     {
       "type": "different",
-      "expected": "Go",
+      "expected": "Topic",
       "heard": "videoge"
     },
     {
       "type": "different",
-      "expected": "Topic",
+      "expected": "Telegramda",
       "heard": "like"
     },
     {
       "type": "different",
-      "expected": "Telegramda",
+      "expected": "ham",
       "heard": "basing"
     },
     {
       "type": "different",
-      "expected": "ham",
-      "heard": "Gotop"
-    },
-    {
-      "type": "different",
       "expected": "bor",
-      "heard": "telegram"
+      "heard": "Gha"
     },
     {
       "type": "different",
       "expected": "Go",
-      "heard": "dahambar"
+      "heard": "top"
     },
     {
       "type": "different",
       "expected": "Topic",
-      "heard": "Gotop"
+      "heard": "telegram"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "de"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "hambar"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Gha"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "top"
     },
     {
       "type": "extra",
@@ -307,27 +317,27 @@
     {
       "type": "different",
       "expected": "bot",
-      "heard": "bat"
+      "heard": "bad"
     },
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "fajdali"
+      "heard": "fayda"
     },
     {
       "type": "different",
       "expected": "bo'lsa",
-      "heard": "bolssa"
+      "heard": "li"
     },
     {
-      "type": "different",
-      "expected": "saqlab",
-      "heard": "saklap"
+      "type": "extra",
+      "expected": "",
+      "heard": "bolsa"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "kwen"
+      "heard": "qoyin"
     }
   ],
   "voice": "d11_gotopic",

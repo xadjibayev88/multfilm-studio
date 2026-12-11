@@ -1,0 +1,254 @@
+{
+  "status": "review",
+  "expected_word_count": 46,
+  "transcribed_word_count": 54,
+  "substitutions": 39,
+  "deletions": 0,
+  "insertions": 8,
+  "error_count": 47,
+  "word_error_rate": 1.0217,
+  "transcript": "Fransus che iltimas khanday bulad. Uchita variant, Mersi, Sylwople ya ki pardan. Jawabing izne izahke yazing, kien tekshering. Tugresi, Sylwople. Dukanda, kafede har sorawdan kien aytelad. Mersi e se rahmat. Pardan, ke ciresis. Kanalge abun e bolin, video ge like basing. Vaile ilawas e telegramda ham bar, vaile ay bad faydali bolse saklap qoying.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Fransuzcha",
+      "heard": "Fransus"
+    },
+    {
+      "type": "different",
+      "expected": "iltimos",
+      "heard": "che"
+    },
+    {
+      "type": "different",
+      "expected": "qanday",
+      "heard": "iltimas"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ladi",
+      "heard": "khanday"
+    },
+    {
+      "type": "different",
+      "expected": "Uchta",
+      "heard": "bulad"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Uchita"
+    },
+    {
+      "type": "different",
+      "expected": "silvuple",
+      "heard": "Sylwople"
+    },
+    {
+      "type": "different",
+      "expected": "yoki",
+      "heard": "ya"
+    },
+    {
+      "type": "different",
+      "expected": "pardon",
+      "heard": "ki"
+    },
+    {
+      "type": "different",
+      "expected": "Javobingizni",
+      "heard": "pardan"
+    },
+    {
+      "type": "different",
+      "expected": "izohga",
+      "heard": "Jawabing"
+    },
+    {
+      "type": "different",
+      "expected": "yozing",
+      "heard": "izne"
+    },
+    {
+      "type": "different",
+      "expected": "keyin",
+      "heard": "izahke"
+    },
+    {
+      "type": "different",
+      "expected": "tekshiring",
+      "heard": "yazing"
+    },
+    {
+      "type": "different",
+      "expected": "To'g'risi",
+      "heard": "kien"
+    },
+    {
+      "type": "different",
+      "expected": "silvuple",
+      "heard": "tekshering"
+    },
+    {
+      "type": "different",
+      "expected": "Do'konda",
+      "heard": "Tugresi"
+    },
+    {
+      "type": "different",
+      "expected": "kafeda",
+      "heard": "Sylwople"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Dukanda"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "kafede"
+    },
+    {
+      "type": "different",
+      "expected": "so'rovdan",
+      "heard": "sorawdan"
+    },
+    {
+      "type": "different",
+      "expected": "keyin",
+      "heard": "kien"
+    },
+    {
+      "type": "different",
+      "expected": "aytiladi",
+      "heard": "aytelad"
+    },
+    {
+      "type": "different",
+      "expected": "esa",
+      "heard": "e"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "se"
+    },
+    {
+      "type": "different",
+      "expected": "Pardon",
+      "heard": "Pardan"
+    },
+    {
+      "type": "different",
+      "expected": "kechirasiz",
+      "heard": "ke"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "ciresis"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "abun"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "bolin"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "video"
+    },
+    {
+      "type": "different",
+      "expected": "Voila",
+      "heard": "ge"
+    },
+    {
+      "type": "different",
+      "expected": "ilovasi",
+      "heard": "like"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "basing"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Vaile"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "ilawas"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "Voila",
+      "heard": "vaile"
+    },
+    {
+      "type": "different",
+      "expected": "AI",
+      "heard": "ay"
+    },
+    {
+      "type": "different",
+      "expected": "bot",
+      "heard": "bad"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "faydali"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "bolse"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "saklap"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "qoying"
+    }
+  ],
+  "voice": "d12_voila",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}

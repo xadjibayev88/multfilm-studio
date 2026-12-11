@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 73,
-  "transcribed_word_count": 75,
-  "substitutions": 67,
-  "deletions": 1,
-  "insertions": 3,
-  "error_count": 71,
-  "word_error_rate": 0.9726,
-  "transcript": "Bitte savdada depositing iznin kancha qismene tawakkel klasis. Sapne bitte savdada belan yuqatish juda asan. Risk bashkara uqaidasi, ber savdada depositing berikki faizdan kup tawakkel klmanyng. Masalaan deposit min dollar bolsa, stop loss urul gende yuqatish on dollar dan ashmasin. Shunde on to stop ketmaked urulsakham, depositing tahminan toxan faizi kalad. Kanalge abune bolin, videoge like basing. Apechtradir telegram dahambar, apechtradir uz botfoydali bolsa, sakhlap kuyn. Savdada hafli, faqat yuqatish ke tayor mablaq belan ishlayng.",
+  "transcribed_word_count": 85,
+  "substitutions": 62,
+  "deletions": 0,
+  "insertions": 12,
+  "error_count": 74,
+  "word_error_rate": 1.0137,
+  "transcript": "Bitte savdada depositing iznin kancha qismene tawakkel klasis. Sapne bitte savdada belan yukatish juda asan. Risk bashkaro qaidashe, ber savdada depositing berikki faizdan kup tawakkel kl main. Masalaan depositing min dollar bolsa, stop loss urul gende yukatish on dollar dan ashmasin. Shunde on to stop ket maket urulsa ham, depositing tahminan tuxan faizi kalad. Kanalge abon e bolin, videoge like basing. Apext radi ir telegramda ham bor, apext radi uz bot faidali bolsa, sakh lab qoyin. Savdada hafli, faqat yukatish ke tayor mablaq belan ishlayng.",
   "differences": [
     {
       "type": "different",
@@ -72,7 +72,7 @@
     {
       "type": "extra",
       "expected": "",
-      "heard": "yuqatish"
+      "heard": "yukatish"
     },
     {
       "type": "different",
@@ -82,12 +82,12 @@
     {
       "type": "different",
       "expected": "boshqaruvi",
-      "heard": "bashkara"
+      "heard": "bashkaro"
     },
     {
       "type": "different",
       "expected": "qoidasi",
-      "heard": "uqaidasi"
+      "heard": "qaidashe"
     },
     {
       "type": "different",
@@ -127,21 +127,26 @@
     {
       "type": "different",
       "expected": "qilmang",
-      "heard": "klmanyng"
+      "heard": "kl"
     },
     {
       "type": "different",
       "expected": "Masalan",
-      "heard": "Masalaan"
+      "heard": "main"
     },
     {
       "type": "different",
       "expected": "depozit",
-      "heard": "deposit"
+      "heard": "Masalaan"
     },
     {
       "type": "different",
       "expected": "ming",
+      "heard": "depositing"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "min"
     },
     {
@@ -172,7 +177,7 @@
     {
       "type": "different",
       "expected": "dollardan",
-      "heard": "yuqatish"
+      "heard": "yukatish"
     },
     {
       "type": "different",
@@ -190,154 +195,164 @@
       "heard": "dan"
     },
     {
-      "type": "different",
-      "expected": "stop",
+      "type": "extra",
+      "expected": "",
       "heard": "ashmasin"
-    },
-    {
-      "type": "different",
-      "expected": "ketma-ket",
-      "heard": "Shunde"
-    },
-    {
-      "type": "different",
-      "expected": "urilsa",
-      "heard": "on"
-    },
-    {
-      "type": "different",
-      "expected": "ham",
-      "heard": "to"
-    },
-    {
-      "type": "different",
-      "expected": "depozitning",
-      "heard": "stop"
-    },
-    {
-      "type": "different",
-      "expected": "taxminan",
-      "heard": "ketmaked"
-    },
-    {
-      "type": "different",
-      "expected": "to'qson",
-      "heard": "urulsakham"
-    },
-    {
-      "type": "different",
-      "expected": "foizi",
-      "heard": "depositing"
-    },
-    {
-      "type": "different",
-      "expected": "qoladi",
-      "heard": "tahminan"
-    },
-    {
-      "type": "different",
-      "expected": "Kanalga",
-      "heard": "toxan"
-    },
-    {
-      "type": "different",
-      "expected": "obuna",
-      "heard": "faizi"
-    },
-    {
-      "type": "different",
-      "expected": "bo'ling",
-      "heard": "kalad"
-    },
-    {
-      "type": "different",
-      "expected": "videoga",
-      "heard": "Kanalge"
-    },
-    {
-      "type": "different",
-      "expected": "layk",
-      "heard": "abune"
-    },
-    {
-      "type": "different",
-      "expected": "bosing",
-      "heard": "bolin"
-    },
-    {
-      "type": "different",
-      "expected": "ApexTrader",
-      "heard": "videoge"
-    },
-    {
-      "type": "different",
-      "expected": "Telegramda",
-      "heard": "like"
-    },
-    {
-      "type": "different",
-      "expected": "ham",
-      "heard": "basing"
-    },
-    {
-      "type": "different",
-      "expected": "bor",
-      "heard": "Apechtradir"
-    },
-    {
-      "type": "different",
-      "expected": "Apex",
-      "heard": "telegram"
-    },
-    {
-      "type": "different",
-      "expected": "Trade",
-      "heard": "dahambar"
     },
     {
       "type": "extra",
       "expected": "",
-      "heard": "apechtradir"
+      "heard": "Shunde"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "on"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "to"
     },
     {
       "type": "different",
-      "expected": "bot",
-      "heard": "botfoydali"
+      "expected": "ketma-ket",
+      "heard": "ket"
+    },
+    {
+      "type": "different",
+      "expected": "urilsa",
+      "heard": "maket"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "urulsa"
+    },
+    {
+      "type": "different",
+      "expected": "depozitning",
+      "heard": "depositing"
+    },
+    {
+      "type": "different",
+      "expected": "taxminan",
+      "heard": "tahminan"
+    },
+    {
+      "type": "different",
+      "expected": "to'qson",
+      "heard": "tuxan"
+    },
+    {
+      "type": "different",
+      "expected": "foizi",
+      "heard": "faizi"
+    },
+    {
+      "type": "different",
+      "expected": "qoladi",
+      "heard": "kalad"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "abon"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "bolin"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "videoge"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "ApexTrader",
+      "heard": "basing"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Apext"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "radi"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "ir"
+    },
+    {
+      "type": "different",
+      "expected": "Apex",
+      "heard": "apext"
+    },
+    {
+      "type": "different",
+      "expected": "Trade",
+      "heard": "radi"
     },
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "bolsa"
+      "heard": "faidali"
     },
     {
       "type": "different",
       "expected": "bo'lsa",
-      "heard": "sakhlap"
+      "heard": "bolsa"
     },
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "kuyn"
+      "heard": "sakh"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "Savdada"
+      "heard": "lab"
     },
     {
       "type": "different",
       "expected": "Savdo",
-      "heard": "hafli"
+      "heard": "qoyin"
     },
     {
-      "type": "missing",
+      "type": "different",
       "expected": "xavfli",
-      "heard": ""
+      "heard": "Savdada"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "hafli"
     },
     {
       "type": "different",
       "expected": "yo'qotishga",
-      "heard": "yuqatish"
+      "heard": "yukatish"
     },
     {
       "type": "different",

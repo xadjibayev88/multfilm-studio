@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 18,
-  "transcribed_word_count": 19,
-  "substitutions": 13,
-  "deletions": 1,
+  "transcribed_word_count": 20,
+  "substitutions": 14,
+  "deletions": 0,
   "insertions": 2,
   "error_count": 16,
   "word_error_rate": 0.8889,
-  "transcript": "Uning vayase adi edi. Tiv ot mas leshti. Bu mavlubiyet emas. Ralebe taqde, baqde vaqshlaqde. Toqre yol uzak bulad.",
+  "transcript": "Uning vayase adi edi. Tiv ot mas leshti. Bu mavlubiyet emas. Ghala be taqde, baqde vaqshlaqde. Toghre yol uzak bulad.",
   "differences": [
     {
       "type": "different",
@@ -47,47 +47,47 @@
     {
       "type": "different",
       "expected": "G'alaba",
-      "heard": "Ralebe"
+      "heard": "Ghala"
     },
     {
       "type": "different",
       "expected": "tog'da",
-      "heard": "taqde"
+      "heard": "be"
     },
     {
       "type": "different",
       "expected": "bog'da",
-      "heard": "baqde"
+      "heard": "taqde"
     },
     {
       "type": "different",
       "expected": "va",
-      "heard": "vaqshlaqde"
+      "heard": "baqde"
     },
     {
       "type": "different",
       "expected": "qishloqda",
-      "heard": "Toqre"
+      "heard": "vaqshlaqde"
     },
     {
       "type": "different",
       "expected": "To'g'ri",
-      "heard": "yol"
+      "heard": "Toghre"
     },
     {
       "type": "different",
       "expected": "yo'l",
-      "heard": "uzak"
+      "heard": "yol"
     },
     {
       "type": "different",
       "expected": "uzoq",
-      "heard": "bulad"
+      "heard": "uzak"
     },
     {
-      "type": "missing",
+      "type": "different",
       "expected": "bo'ladi",
-      "heard": ""
+      "heard": "bulad"
     }
   ],
   "voice": "test_b",
