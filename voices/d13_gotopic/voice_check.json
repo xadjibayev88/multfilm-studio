@@ -1,0 +1,304 @@
+{
+  "status": "review",
+  "expected_word_count": 63,
+  "transcribed_word_count": 62,
+  "substitutions": 54,
+  "deletions": 2,
+  "insertions": 1,
+  "error_count": 57,
+  "word_error_rate": 0.9048,
+  "transcript": "Kariz che de aqat haqde en kireki ikisuz bar. Mashaia wa madabsaia. Farkin nemada. Mashaia yana mazali. Mad butam saia ise bar. Madabsaia yana mazasiz. Apsaia yuk digene. Endisiz aiting. Kariz dostingisiz ge kimchip shirde, juda mazali. Qaisi buren aitasiz. Jawabne izahke yazing. Kanalge abune boling video ge like basing. Gatap telegramda ham bar. Gatap et uz botfoy dali bolsa sakhlaq kwen.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Koreyschada",
+      "heard": "Kariz"
+    },
+    {
+      "type": "different",
+      "expected": "ovqat",
+      "heard": "che"
+    },
+    {
+      "type": "different",
+      "expected": "haqida",
+      "heard": "de"
+    },
+    {
+      "type": "different",
+      "expected": "eng",
+      "heard": "aqat"
+    },
+    {
+      "type": "different",
+      "expected": "kerakli",
+      "heard": "haqde"
+    },
+    {
+      "type": "different",
+      "expected": "ikki",
+      "heard": "en"
+    },
+    {
+      "type": "different",
+      "expected": "so'z",
+      "heard": "kireki"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "ikisuz"
+    },
+    {
+      "type": "different",
+      "expected": "Mashissoyo",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "va",
+      "heard": "Mashaia"
+    },
+    {
+      "type": "different",
+      "expected": "madopsoyo",
+      "heard": "wa"
+    },
+    {
+      "type": "different",
+      "expected": "Farqi",
+      "heard": "madabsaia"
+    },
+    {
+      "type": "different",
+      "expected": "nimada",
+      "heard": "Farkin"
+    },
+    {
+      "type": "different",
+      "expected": "Mashissoyo",
+      "heard": "nemada"
+    },
+    {
+      "type": "different",
+      "expected": "ya'ni",
+      "heard": "Mashaia"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "yana"
+    },
+    {
+      "type": "different",
+      "expected": "Mat",
+      "heard": "Mad"
+    },
+    {
+      "type": "different",
+      "expected": "bu",
+      "heard": "butam"
+    },
+    {
+      "type": "different",
+      "expected": "ta'm",
+      "heard": "saia"
+    },
+    {
+      "type": "different",
+      "expected": "issoyo",
+      "heard": "ise"
+    },
+    {
+      "type": "different",
+      "expected": "esa",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "Madabsaia"
+    },
+    {
+      "type": "different",
+      "expected": "Madopsoyo",
+      "heard": "yana"
+    },
+    {
+      "type": "missing",
+      "expected": "ya'ni",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "Opsoyo",
+      "heard": "Apsaia"
+    },
+    {
+      "type": "different",
+      "expected": "yo'q",
+      "heard": "yuk"
+    },
+    {
+      "type": "different",
+      "expected": "degani",
+      "heard": "digene"
+    },
+    {
+      "type": "different",
+      "expected": "Endi",
+      "heard": "Endisiz"
+    },
+    {
+      "type": "different",
+      "expected": "siz",
+      "heard": "aiting"
+    },
+    {
+      "type": "different",
+      "expected": "ayting",
+      "heard": "Kariz"
+    },
+    {
+      "type": "different",
+      "expected": "koreys",
+      "heard": "dostingisiz"
+    },
+    {
+      "type": "different",
+      "expected": "do'stingiz",
+      "heard": "ge"
+    },
+    {
+      "type": "different",
+      "expected": "sizga",
+      "heard": "kimchip"
+    },
+    {
+      "type": "different",
+      "expected": "kimchi",
+      "heard": "shirde"
+    },
+    {
+      "type": "missing",
+      "expected": "pishirdi",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "Qaysi",
+      "heard": "Qaisi"
+    },
+    {
+      "type": "different",
+      "expected": "birini",
+      "heard": "buren"
+    },
+    {
+      "type": "different",
+      "expected": "aytasiz",
+      "heard": "aitasiz"
+    },
+    {
+      "type": "different",
+      "expected": "Javobni",
+      "heard": "Jawabne"
+    },
+    {
+      "type": "different",
+      "expected": "izohga",
+      "heard": "izahke"
+    },
+    {
+      "type": "different",
+      "expected": "yozing",
+      "heard": "yazing"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "abune"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "boling"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "video"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "ge"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
+      "heard": "basing"
+    },
+    {
+      "type": "different",
+      "expected": "Topic",
+      "heard": "Gatap"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
+      "heard": "Gatap"
+    },
+    {
+      "type": "different",
+      "expected": "Topic",
+      "heard": "et"
+    },
+    {
+      "type": "different",
+      "expected": "bot",
+      "heard": "botfoy"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "dali"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "bolsa"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "sakhlaq"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "kwen"
+    }
+  ],
+  "voice": "d13_gotopic",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}

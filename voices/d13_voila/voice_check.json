@@ -1,0 +1,279 @@
+{
+  "status": "review",
+  "expected_word_count": 55,
+  "transcribed_word_count": 51,
+  "substitutions": 48,
+  "deletions": 4,
+  "insertions": 0,
+  "error_count": 52,
+  "word_error_rate": 0.9455,
+  "transcript": "Fransos che bilmai man qandai bulad. Uchita variant, JTEM JENESEPA YAKI BAN NEW. Jawa bingizne izakhe yazing, kein tekshering. Tograse JENESEPA. Soz masos, min bilmai man. JTEM ESESENESEPA MAN. BAN NEW HAIRLITUN. Kanalge abun e bolin, videoge like basing. Vaila ilawasi telegramda ham bar, vaila e bot faydali bolsa saqlap qoying.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Fransuzcha",
+      "heard": "Fransos"
+    },
+    {
+      "type": "different",
+      "expected": "bilmayman",
+      "heard": "che"
+    },
+    {
+      "type": "different",
+      "expected": "qanday",
+      "heard": "bilmai"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ladi",
+      "heard": "man"
+    },
+    {
+      "type": "different",
+      "expected": "Uchta",
+      "heard": "qandai"
+    },
+    {
+      "type": "different",
+      "expected": "variant",
+      "heard": "bulad"
+    },
+    {
+      "type": "different",
+      "expected": "je",
+      "heard": "Uchita"
+    },
+    {
+      "type": "different",
+      "expected": "tem",
+      "heard": "variant"
+    },
+    {
+      "type": "different",
+      "expected": "je",
+      "heard": "JTEM"
+    },
+    {
+      "type": "different",
+      "expected": "ne",
+      "heard": "JENESEPA"
+    },
+    {
+      "type": "different",
+      "expected": "se",
+      "heard": "YAKI"
+    },
+    {
+      "type": "different",
+      "expected": "pa",
+      "heard": "BAN"
+    },
+    {
+      "type": "different",
+      "expected": "yoki",
+      "heard": "NEW"
+    },
+    {
+      "type": "different",
+      "expected": "bon",
+      "heard": "Jawa"
+    },
+    {
+      "type": "different",
+      "expected": "nyui",
+      "heard": "bingizne"
+    },
+    {
+      "type": "different",
+      "expected": "Javobingizni",
+      "heard": "izakhe"
+    },
+    {
+      "type": "different",
+      "expected": "izohga",
+      "heard": "yazing"
+    },
+    {
+      "type": "different",
+      "expected": "yozing",
+      "heard": "kein"
+    },
+    {
+      "type": "different",
+      "expected": "keyin",
+      "heard": "tekshering"
+    },
+    {
+      "type": "different",
+      "expected": "tekshiring",
+      "heard": "Tograse"
+    },
+    {
+      "type": "different",
+      "expected": "To'g'risi",
+      "heard": "JENESEPA"
+    },
+    {
+      "type": "different",
+      "expected": "je",
+      "heard": "Soz"
+    },
+    {
+      "type": "different",
+      "expected": "ne",
+      "heard": "masos"
+    },
+    {
+      "type": "different",
+      "expected": "se",
+      "heard": "min"
+    },
+    {
+      "type": "different",
+      "expected": "pa",
+      "heard": "bilmai"
+    },
+    {
+      "type": "different",
+      "expected": "So'zma-so'z",
+      "heard": "man"
+    },
+    {
+      "type": "different",
+      "expected": "men",
+      "heard": "JTEM"
+    },
+    {
+      "type": "different",
+      "expected": "bilmayman",
+      "heard": "ESESENESEPA"
+    },
+    {
+      "type": "different",
+      "expected": "Je",
+      "heard": "MAN"
+    },
+    {
+      "type": "different",
+      "expected": "tem",
+      "heard": "BAN"
+    },
+    {
+      "type": "different",
+      "expected": "esa",
+      "heard": "NEW"
+    },
+    {
+      "type": "different",
+      "expected": "seni",
+      "heard": "HAIRLITUN"
+    },
+    {
+      "type": "different",
+      "expected": "sevaman",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "Bon",
+      "heard": "abun"
+    },
+    {
+      "type": "different",
+      "expected": "nyui",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "xayrli",
+      "heard": "bolin"
+    },
+    {
+      "type": "different",
+      "expected": "tun",
+      "heard": "videoge"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "basing"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "Vaila"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "ilawasi"
+    },
+    {
+      "type": "missing",
+      "expected": "layk",
+      "heard": ""
+    },
+    {
+      "type": "missing",
+      "expected": "bosing",
+      "heard": ""
+    },
+    {
+      "type": "missing",
+      "expected": "Voila",
+      "heard": ""
+    },
+    {
+      "type": "missing",
+      "expected": "ilovasi",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "Voila",
+      "heard": "vaila"
+    },
+    {
+      "type": "different",
+      "expected": "AI",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "faydali"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "bolsa"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "saqlap"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "qoying"
+    }
+  ],
+  "voice": "d13_voila",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}
