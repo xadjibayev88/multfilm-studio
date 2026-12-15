@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 66,
-  "transcribed_word_count": 68,
-  "substitutions": 52,
-  "deletions": 2,
-  "insertions": 4,
-  "error_count": 58,
-  "word_error_rate": 0.8788,
-  "transcript": "Neige trii dirlar berkhil hatana qaita qaitaqlad. Chunki hec narsane yazmaid. Yechim, savda jurnali. Har savdadan kein torta narsane yazin. Kirush sabab. Stop loss kairdeid. Netige. Va ushe pait tege khstu hu. Haftade bir marti jurnalna okin, takirorlanyatkan hatalar ozikorunip qalad. Kanalge abun e bolin, videoge like basin. Apextradir telegramda hambar, Apextradir uz bot fajda li bolsa saqlab koin. Savda hafli, faqat yukat shke tayor mablaq bilan ishlayn.",
+  "transcribed_word_count": 70,
+  "substitutions": 55,
+  "deletions": 1,
+  "insertions": 5,
+  "error_count": 61,
+  "word_error_rate": 0.9242,
+  "transcript": "Neige trii dirlar berkhil hatana kayta kaytaqlad. Chunki hec narsane yazmaid. Yechim, savda jurnali. Har savdadan kein torta narsane yazin. Kirish sabab. Stop loss kayerdeid. Netige. Va ushe pay tagi xstu hu. Haftade ber marte jurnalna okin, takirorlanyatken hatalar ozikorunip qolad. Kenalge abun e bolim, videoge like basin. Apextradi ir telegramda ham bar, Apextradi oz bot fajda li bolsa, sakhlab koein. Savda hafli, fakat yukotchi ke tayor mablaq bilan ishlayn.",
   "differences": [
     {
       "type": "different",
@@ -37,12 +37,12 @@
     {
       "type": "different",
       "expected": "qayta-qayta",
-      "heard": "qaita"
+      "heard": "kayta"
     },
     {
       "type": "different",
       "expected": "qiladi",
-      "heard": "qaitaqlad"
+      "heard": "kaytaqlad"
     },
     {
       "type": "different",
@@ -91,11 +91,6 @@
     },
     {
       "type": "different",
-      "expected": "Kirish",
-      "heard": "Kirush"
-    },
-    {
-      "type": "different",
       "expected": "sababi",
       "heard": "sabab"
     },
@@ -112,7 +107,7 @@
     {
       "type": "different",
       "expected": "edi",
-      "heard": "kairdeid"
+      "heard": "kayerdeid"
     },
     {
       "type": "different",
@@ -127,121 +122,131 @@
     {
       "type": "different",
       "expected": "paytdagi",
-      "heard": "pait"
+      "heard": "pay"
     },
     {
       "type": "different",
       "expected": "his-tuyg'u",
-      "heard": "tege"
+      "heard": "tagi"
     },
     {
       "type": "different",
       "expected": "Haftada",
-      "heard": "khstu"
+      "heard": "xstu"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "bir",
       "heard": "hu"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "Haftade"
     },
     {
       "type": "different",
       "expected": "marta",
-      "heard": "marti"
+      "heard": "Haftade"
     },
     {
       "type": "different",
       "expected": "jurnalni",
-      "heard": "jurnalna"
+      "heard": "ber"
     },
     {
       "type": "different",
       "expected": "o'qing",
-      "heard": "okin"
+      "heard": "marte"
     },
     {
       "type": "different",
       "expected": "takrorlanayotgan",
-      "heard": "takirorlanyatkan"
+      "heard": "jurnalna"
     },
     {
       "type": "different",
       "expected": "xatolar",
-      "heard": "hatalar"
+      "heard": "okin"
     },
     {
       "type": "different",
       "expected": "o'zi",
-      "heard": "ozikorunip"
+      "heard": "takirorlanyatken"
     },
     {
       "type": "different",
       "expected": "ko'rinib",
-      "heard": "qalad"
+      "heard": "hatalar"
     },
     {
       "type": "different",
       "expected": "qoladi",
-      "heard": "Kanalge"
+      "heard": "ozikorunip"
     },
     {
       "type": "different",
       "expected": "Kanalga",
-      "heard": "abun"
+      "heard": "qolad"
     },
     {
       "type": "different",
       "expected": "obuna",
-      "heard": "e"
+      "heard": "Kenalge"
     },
     {
       "type": "different",
       "expected": "bo'ling",
-      "heard": "bolin"
+      "heard": "abun"
     },
     {
       "type": "different",
       "expected": "videoga",
-      "heard": "videoge"
+      "heard": "e"
     },
     {
       "type": "different",
       "expected": "layk",
-      "heard": "like"
+      "heard": "bolim"
     },
     {
       "type": "different",
       "expected": "bosing",
-      "heard": "basin"
+      "heard": "videoge"
     },
     {
       "type": "different",
       "expected": "ApexTrader",
-      "heard": "Apextradir"
+      "heard": "like"
     },
     {
-      "type": "different",
-      "expected": "ham",
-      "heard": "hambar"
+      "type": "extra",
+      "expected": "",
+      "heard": "basin"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Apextradi"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "ir"
     },
     {
       "type": "different",
       "expected": "bor",
-      "heard": "Apextradir"
+      "heard": "bar"
     },
     {
-      "type": "missing",
+      "type": "different",
       "expected": "Apex",
-      "heard": ""
+      "heard": "Apextradi"
+    },
+    {
+      "type": "different",
+      "expected": "Trade",
+      "heard": "oz"
     },
     {
       "type": "missing",
-      "expected": "Trade",
+      "expected": "Uz",
       "heard": ""
     },
     {
@@ -255,38 +260,48 @@
       "heard": "li"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "saqlab",
       "heard": "bolsa"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "koin"
+      "heard": "sakhlab"
     },
     {
       "type": "different",
       "expected": "Savdo",
-      "heard": "Savda"
+      "heard": "koein"
     },
     {
       "type": "different",
       "expected": "xavfli",
+      "heard": "Savda"
+    },
+    {
+      "type": "different",
+      "expected": "faqat",
       "heard": "hafli"
     },
     {
       "type": "different",
       "expected": "yo'qotishga",
-      "heard": "yukat"
+      "heard": "fakat"
     },
     {
       "type": "different",
       "expected": "tayyor",
-      "heard": "shke"
+      "heard": "yukotchi"
     },
     {
       "type": "different",
       "expected": "mablag",
+      "heard": "ke"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "tayor"
     },
     {

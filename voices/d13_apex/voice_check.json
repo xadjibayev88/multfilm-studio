@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 71,
-  "transcribed_word_count": 74,
-  "substitutions": 54,
+  "transcribed_word_count": 75,
+  "substitutions": 58,
   "deletions": 1,
-  "insertions": 4,
-  "error_count": 59,
-  "word_error_rate": 0.831,
-  "transcript": "Savdage kirishtan aldın ozingizge bitte saval bering. Kanche tavakyal kliyapman wa kanche ktiyapman. Bu risk wa fayda nispatı. Masalan stop loss on dollar makhsat yigirma dollar. Nispat birge ikki. Agar makhsat stopdan ham yakim bolsa bunde savdane utgezeb yubarga makul. Nispatna har savdadan aldın xsopleng. Kanalge abun e boling videoge like bolsing. Apeght radir telegramda ham bor. Apeght radir uzbot fayda li bolsa saqlap koing. Savdah hafli, fakat yukkot shke tayyorma ablaq bilan ishling.",
+  "insertions": 5,
+  "error_count": 64,
+  "word_error_rate": 0.9014,
+  "transcript": "Savdage kirishtan aldın o zingizge bitte saval bering. Kanche tavakyal kliyapman wa kanche ktiyapman. Bu risk wa fayda nispati. Masalan stop loss 10 dolar makhsat yigirma dolar. Nispat birge ikki. Agar makhsat stoptan ham yakim bolsa bunde savdane utgeze biyubarga makul. Nispatna har savdadan aldın xsopleng. Kanalge abun e boling videoge like bolsing. Apeght radir telegramda ham bar, apeght radir uzbot fayda li bolsa saqlap kuyin. Savdah hafli, fakat yukkot shke tayyorma ablaq bilan ishleng.",
   "differences": [
     {
       "type": "different",
@@ -27,16 +27,21 @@
     {
       "type": "different",
       "expected": "o'zingizga",
-      "heard": "ozingizge"
+      "heard": "o"
     },
     {
       "type": "different",
       "expected": "bitta",
-      "heard": "bitte"
+      "heard": "zingizge"
     },
     {
       "type": "different",
       "expected": "savol",
+      "heard": "bitte"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "saval"
     },
     {
@@ -82,7 +87,7 @@
     {
       "type": "different",
       "expected": "nisbati",
-      "heard": "nispatı"
+      "heard": "nispati"
     },
     {
       "type": "different",
@@ -95,14 +100,24 @@
       "heard": "loss"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "on"
+      "type": "different",
+      "expected": "dollar",
+      "heard": "10"
     },
     {
       "type": "different",
       "expected": "maqsad",
+      "heard": "dolar"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "makhsat"
+    },
+    {
+      "type": "different",
+      "expected": "dollar",
+      "heard": "dolar"
     },
     {
       "type": "different",
@@ -123,6 +138,11 @@
       "type": "different",
       "expected": "maqsad",
       "heard": "makhsat"
+    },
+    {
+      "type": "different",
+      "expected": "stopdan",
+      "heard": "stoptan"
     },
     {
       "type": "different",
@@ -147,12 +167,12 @@
     {
       "type": "different",
       "expected": "o'tkazib",
-      "heard": "utgezeb"
+      "heard": "utgeze"
     },
     {
       "type": "different",
       "expected": "yuborgan",
-      "heard": "yubarga"
+      "heard": "biyubarga"
     },
     {
       "type": "different",
@@ -226,8 +246,13 @@
     },
     {
       "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
       "expected": "Apex",
-      "heard": "Apeght"
+      "heard": "apeght"
     },
     {
       "type": "different",
@@ -262,7 +287,7 @@
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "koing"
+      "heard": "kuyin"
     },
     {
       "type": "different",
@@ -302,7 +327,7 @@
     {
       "type": "different",
       "expected": "ishlang",
-      "heard": "ishling"
+      "heard": "ishleng"
     }
   ],
   "voice": "d13_apex",

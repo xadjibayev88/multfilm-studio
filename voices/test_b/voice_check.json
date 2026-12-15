@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 18,
-  "transcribed_word_count": 19,
-  "substitutions": 13,
+  "transcribed_word_count": 18,
+  "substitutions": 14,
   "deletions": 1,
-  "insertions": 2,
+  "insertions": 1,
   "error_count": 16,
   "word_error_rate": 0.8889,
-  "transcript": "Uning vayase adi edi. Tiv ot mas leshti. Bu mavlubiyet emas. Ralebe taqde, baqde vaqshlaqde. Toqre yol uzak bulad.",
+  "transcript": "Uning vayase adi edi. Tiv otmas leshti. Bu mavlubyet imas. Ralebe taqde, baqde vaqshlaqde. Toqre yol uzaq bulad.",
   "differences": [
     {
       "type": "different",
@@ -27,12 +27,7 @@
     {
       "type": "different",
       "expected": "o'tmaslashdi",
-      "heard": "ot"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "mas"
+      "heard": "otmas"
     },
     {
       "type": "extra",
@@ -42,7 +37,12 @@
     {
       "type": "different",
       "expected": "mag'lubiyat",
-      "heard": "mavlubiyet"
+      "heard": "mavlubyet"
+    },
+    {
+      "type": "different",
+      "expected": "emas",
+      "heard": "imas"
     },
     {
       "type": "different",
@@ -77,7 +77,7 @@
     {
       "type": "different",
       "expected": "yo'l",
-      "heard": "uzak"
+      "heard": "uzaq"
     },
     {
       "type": "different",

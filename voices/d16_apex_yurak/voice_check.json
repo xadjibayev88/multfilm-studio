@@ -1,0 +1,369 @@
+{
+  "status": "review",
+  "expected_word_count": 74,
+  "transcribed_word_count": 70,
+  "substitutions": 64,
+  "deletions": 5,
+  "insertions": 1,
+  "error_count": 70,
+  "word_error_rate": 0.9459,
+  "transcript": "Yuragingis grafike karab uradimme. Narf txti, vakhimme. Narf qotarldi, akshqozlik. Ishanin savdadi enq madxata haiajan. Lekin bu yerdibir mahmabar, haiajan belan aqilgian savdadi rege bulmaid. Apeftradir isse haiajan lammaid. Signal kelede, stop loss ve take profit aldından qoylede, pazitse rege boyche boshkarlede. Yurake mas rege savdaqlede. Kanalge abune bolim, videoge like basing. Apeftradir telegramda hambar, apeftradir uzbot vaidali bolsa, saqlap qoyin. Savdaq hafli, fakat yukkot shke tayar mablaq belan ishlaing.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Yuragingiz",
+      "heard": "Yuragingis"
+    },
+    {
+      "type": "different",
+      "expected": "grafikka",
+      "heard": "grafike"
+    },
+    {
+      "type": "different",
+      "expected": "qarab",
+      "heard": "karab"
+    },
+    {
+      "type": "different",
+      "expected": "uradimi",
+      "heard": "uradimme"
+    },
+    {
+      "type": "different",
+      "expected": "Narx",
+      "heard": "Narf"
+    },
+    {
+      "type": "different",
+      "expected": "tushdi",
+      "heard": "txti"
+    },
+    {
+      "type": "different",
+      "expected": "vahima",
+      "heard": "vakhimme"
+    },
+    {
+      "type": "different",
+      "expected": "Narx",
+      "heard": "Narf"
+    },
+    {
+      "type": "different",
+      "expected": "ko'tarildi",
+      "heard": "qotarldi"
+    },
+    {
+      "type": "different",
+      "expected": "ochko'zlik",
+      "heard": "akshqozlik"
+    },
+    {
+      "type": "different",
+      "expected": "Ishoning",
+      "heard": "Ishanin"
+    },
+    {
+      "type": "different",
+      "expected": "savdoda",
+      "heard": "savdadi"
+    },
+    {
+      "type": "different",
+      "expected": "eng",
+      "heard": "enq"
+    },
+    {
+      "type": "different",
+      "expected": "qimmat",
+      "heard": "madxata"
+    },
+    {
+      "type": "different",
+      "expected": "xato",
+      "heard": "haiajan"
+    },
+    {
+      "type": "missing",
+      "expected": "hayajon",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "yerda",
+      "heard": "yerdibir"
+    },
+    {
+      "type": "different",
+      "expected": "bir",
+      "heard": "mahmabar"
+    },
+    {
+      "type": "different",
+      "expected": "muammo",
+      "heard": "haiajan"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "belan"
+    },
+    {
+      "type": "different",
+      "expected": "hayajon",
+      "heard": "aqilgian"
+    },
+    {
+      "type": "different",
+      "expected": "bilan",
+      "heard": "savdadi"
+    },
+    {
+      "type": "different",
+      "expected": "ochilgan",
+      "heard": "rege"
+    },
+    {
+      "type": "different",
+      "expected": "savdoda",
+      "heard": "bulmaid"
+    },
+    {
+      "type": "different",
+      "expected": "reja",
+      "heard": "Apeftradir"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lmaydi",
+      "heard": "isse"
+    },
+    {
+      "type": "different",
+      "expected": "ApexTrader",
+      "heard": "haiajan"
+    },
+    {
+      "type": "different",
+      "expected": "esa",
+      "heard": "lammaid"
+    },
+    {
+      "type": "missing",
+      "expected": "hayajonlanmaydi",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "keladi",
+      "heard": "kelede"
+    },
+    {
+      "type": "different",
+      "expected": "stop-loss",
+      "heard": "stop"
+    },
+    {
+      "type": "different",
+      "expected": "va",
+      "heard": "loss"
+    },
+    {
+      "type": "different",
+      "expected": "teyk",
+      "heard": "ve"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "take"
+    },
+    {
+      "type": "different",
+      "expected": "oldindan",
+      "heard": "aldından"
+    },
+    {
+      "type": "different",
+      "expected": "qo'yiladi",
+      "heard": "qoylede"
+    },
+    {
+      "type": "different",
+      "expected": "pozitsiya",
+      "heard": "pazitse"
+    },
+    {
+      "type": "different",
+      "expected": "reja",
+      "heard": "rege"
+    },
+    {
+      "type": "different",
+      "expected": "bo'yicha",
+      "heard": "boyche"
+    },
+    {
+      "type": "different",
+      "expected": "boshqariladi",
+      "heard": "boshkarlede"
+    },
+    {
+      "type": "different",
+      "expected": "Yurak",
+      "heard": "Yurake"
+    },
+    {
+      "type": "different",
+      "expected": "emas",
+      "heard": "mas"
+    },
+    {
+      "type": "different",
+      "expected": "reja",
+      "heard": "rege"
+    },
+    {
+      "type": "different",
+      "expected": "savdo",
+      "heard": "savdaqlede"
+    },
+    {
+      "type": "different",
+      "expected": "qiladi",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "abune"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "bolim"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "videoge"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "basing"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "Apeftradir"
+    },
+    {
+      "type": "missing",
+      "expected": "ApexTrader",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "ham",
+      "heard": "hambar"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "apeftradir"
+    },
+    {
+      "type": "different",
+      "expected": "Apex",
+      "heard": "uzbot"
+    },
+    {
+      "type": "different",
+      "expected": "Trade",
+      "heard": "vaidali"
+    },
+    {
+      "type": "different",
+      "expected": "Uz",
+      "heard": "bolsa"
+    },
+    {
+      "type": "different",
+      "expected": "bot",
+      "heard": "saqlap"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "qoyin"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "Savdaq"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "hafli"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "fakat"
+    },
+    {
+      "type": "different",
+      "expected": "Savdo",
+      "heard": "yukkot"
+    },
+    {
+      "type": "different",
+      "expected": "xavfli",
+      "heard": "shke"
+    },
+    {
+      "type": "different",
+      "expected": "faqat",
+      "heard": "tayar"
+    },
+    {
+      "type": "different",
+      "expected": "yo'qotishga",
+      "heard": "mablaq"
+    },
+    {
+      "type": "different",
+      "expected": "tayyor",
+      "heard": "belan"
+    },
+    {
+      "type": "different",
+      "expected": "mablag",
+      "heard": "ishlaing"
+    },
+    {
+      "type": "missing",
+      "expected": "bilan",
+      "heard": ""
+    },
+    {
+      "type": "missing",
+      "expected": "ishlang",
+      "heard": ""
+    }
+  ],
+  "voice": "d16_apex_yurak",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}

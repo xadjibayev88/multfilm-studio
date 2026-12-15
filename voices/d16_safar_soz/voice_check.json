@@ -1,0 +1,364 @@
+{
+  "status": "review",
+  "expected_word_count": 69,
+  "transcribed_word_count": 80,
+  "substitutions": 58,
+  "deletions": 0,
+  "insertions": 11,
+  "error_count": 69,
+  "word_error_rate": 1.0,
+  "transcript": "Isha nngsiz nymische nha allakachan bilasis. Butir brad nymische butir brad yana sar yagulinan. Bukhkeltir, butcheltir. Rüksek, rüksek. Feirverk, feirverk, sos masos, al of ishe. Shlek baum, shlek baum. Buning sirene madhe. Bu soslar ozbek tilige rus tili arkali nymis tiliden kirgen. Demek, brenci qadamnisiz allakachan koi gansis. Kal gennene safar ayde ozbek tilide ay ustas bilan orgenin. Kanalge abun e bolin, video ge like basin. Safar ay telegramda ham bar, safar ay uz bad fayda li bolse saklap koiin.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Ishoning",
+      "heard": "Isha"
+    },
+    {
+      "type": "different",
+      "expected": "siz",
+      "heard": "nngsiz"
+    },
+    {
+      "type": "different",
+      "expected": "nemischani",
+      "heard": "nymische"
+    },
+    {
+      "type": "different",
+      "expected": "allaqachon",
+      "heard": "nha"
+    },
+    {
+      "type": "different",
+      "expected": "bilasiz",
+      "heard": "allakachan"
+    },
+    {
+      "type": "different",
+      "expected": "Buterbrod",
+      "heard": "bilasis"
+    },
+    {
+      "type": "different",
+      "expected": "nemischa",
+      "heard": "Butir"
+    },
+    {
+      "type": "different",
+      "expected": "Butterbrot",
+      "heard": "brad"
+    },
+    {
+      "type": "different",
+      "expected": "ya'ni",
+      "heard": "nymische"
+    },
+    {
+      "type": "different",
+      "expected": "sariyog'li",
+      "heard": "butir"
+    },
+    {
+      "type": "different",
+      "expected": "non",
+      "heard": "brad"
+    },
+    {
+      "type": "different",
+      "expected": "Buxgalter",
+      "heard": "yana"
+    },
+    {
+      "type": "different",
+      "expected": "Buchhalter",
+      "heard": "sar"
+    },
+    {
+      "type": "different",
+      "expected": "Ryukzak",
+      "heard": "yagulinan"
+    },
+    {
+      "type": "different",
+      "expected": "Rucksack",
+      "heard": "Bukhkeltir"
+    },
+    {
+      "type": "different",
+      "expected": "Feyerverk",
+      "heard": "butcheltir"
+    },
+    {
+      "type": "different",
+      "expected": "Feuerwerk",
+      "heard": "Rüksek"
+    },
+    {
+      "type": "different",
+      "expected": "so'zma-so'z",
+      "heard": "rüksek"
+    },
+    {
+      "type": "different",
+      "expected": "olov",
+      "heard": "Feirverk"
+    },
+    {
+      "type": "different",
+      "expected": "ishi",
+      "heard": "feirverk"
+    },
+    {
+      "type": "different",
+      "expected": "Shlagbaum",
+      "heard": "sos"
+    },
+    {
+      "type": "different",
+      "expected": "Schlagbaum",
+      "heard": "masos"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "al"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "of"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "ishe"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Shlek"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "baum"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "shlek"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "baum"
+    },
+    {
+      "type": "different",
+      "expected": "siri",
+      "heard": "sirene"
+    },
+    {
+      "type": "different",
+      "expected": "nimada",
+      "heard": "madhe"
+    },
+    {
+      "type": "different",
+      "expected": "so'zlar",
+      "heard": "soslar"
+    },
+    {
+      "type": "different",
+      "expected": "o'zbek",
+      "heard": "ozbek"
+    },
+    {
+      "type": "different",
+      "expected": "tiliga",
+      "heard": "tilige"
+    },
+    {
+      "type": "different",
+      "expected": "orqali",
+      "heard": "arkali"
+    },
+    {
+      "type": "different",
+      "expected": "nemis",
+      "heard": "nymis"
+    },
+    {
+      "type": "different",
+      "expected": "tilidan",
+      "heard": "tiliden"
+    },
+    {
+      "type": "different",
+      "expected": "kirgan",
+      "heard": "kirgen"
+    },
+    {
+      "type": "different",
+      "expected": "Demak",
+      "heard": "Demek"
+    },
+    {
+      "type": "different",
+      "expected": "birinchi",
+      "heard": "brenci"
+    },
+    {
+      "type": "different",
+      "expected": "qadamni",
+      "heard": "qadamnisiz"
+    },
+    {
+      "type": "different",
+      "expected": "siz",
+      "heard": "allakachan"
+    },
+    {
+      "type": "different",
+      "expected": "allaqachon",
+      "heard": "koi"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ygansiz",
+      "heard": "gansis"
+    },
+    {
+      "type": "different",
+      "expected": "Qolganini",
+      "heard": "Kal"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "gennene"
+    },
+    {
+      "type": "different",
+      "expected": "AI'da",
+      "heard": "ayde"
+    },
+    {
+      "type": "different",
+      "expected": "o'zbek",
+      "heard": "ozbek"
+    },
+    {
+      "type": "different",
+      "expected": "tilida",
+      "heard": "tilide"
+    },
+    {
+      "type": "different",
+      "expected": "AI",
+      "heard": "ay"
+    },
+    {
+      "type": "different",
+      "expected": "ustoz",
+      "heard": "ustas"
+    },
+    {
+      "type": "different",
+      "expected": "o'rganing",
+      "heard": "orgenin"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "Kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "abun"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "e"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "bolin"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "video"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "ge"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "like"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "basin"
+    },
+    {
+      "type": "different",
+      "expected": "AI",
+      "heard": "ay"
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "AI",
+      "heard": "ay"
+    },
+    {
+      "type": "different",
+      "expected": "bot",
+      "heard": "bad"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "fayda"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "li"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "bolse"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "saklap"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "koiin"
+    }
+  ],
+  "voice": "d16_safar_soz",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}

@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 46,
-  "transcribed_word_count": 50,
+  "transcribed_word_count": 48,
   "substitutions": 37,
   "deletions": 1,
-  "insertions": 5,
-  "error_count": 43,
-  "word_error_rate": 0.9348,
-  "transcript": "Fransus qe o revar nmhe digan. Uchde variant salam hayr yaki rahmat. Jawabing izne izahke yazin qein teksherin. Tugurisi hayr. O revar yane yane korushkun qe. Salam ese banjur. Rahmat mersi. Kanalge abun e bolin video ge like basin. Vaila ilavasi telegramda ham bar, vaila ebat faydali bolsa saklap qoyin.",
+  "insertions": 3,
+  "error_count": 41,
+  "word_error_rate": 0.8913,
+  "transcript": "Fransus che o revar nime digan. Uchte variant salam hayr yaki rahmat. Jawabing izne izahke yazin, kein teksherin. Toghursi hayr. O revar yane yane korushkuncha. Salam ese banjur. Rahmat mersi. Kanalge abun e bolin, videoge like basin. Vaila ilavasi telegramda ham bar, vaila ebat faydali bolsa saklap qoyin.",
   "differences": [
     {
       "type": "different",
@@ -17,7 +17,7 @@
     {
       "type": "extra",
       "expected": "",
-      "heard": "qe"
+      "heard": "che"
     },
     {
       "type": "different",
@@ -27,7 +27,7 @@
     {
       "type": "different",
       "expected": "nima",
-      "heard": "nmhe"
+      "heard": "nime"
     },
     {
       "type": "different",
@@ -37,7 +37,7 @@
     {
       "type": "different",
       "expected": "Uchta",
-      "heard": "Uchde"
+      "heard": "Uchte"
     },
     {
       "type": "different",
@@ -77,7 +77,7 @@
     {
       "type": "different",
       "expected": "tekshiring",
-      "heard": "qein"
+      "heard": "kein"
     },
     {
       "type": "different",
@@ -87,7 +87,7 @@
     {
       "type": "different",
       "expected": "xayr",
-      "heard": "Tugurisi"
+      "heard": "Toghursi"
     },
     {
       "type": "extra",
@@ -112,26 +112,21 @@
     {
       "type": "different",
       "expected": "ko'rishguncha",
-      "heard": "korushkun"
+      "heard": "korushkuncha"
     },
     {
       "type": "different",
       "expected": "Salom",
-      "heard": "qe"
-    },
-    {
-      "type": "different",
-      "expected": "esa",
       "heard": "Salam"
     },
     {
       "type": "different",
-      "expected": "bonjur",
+      "expected": "esa",
       "heard": "ese"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "bonjur",
       "heard": "banjur"
     },
     {
@@ -157,26 +152,21 @@
     {
       "type": "different",
       "expected": "layk",
-      "heard": "video"
+      "heard": "videoge"
     },
     {
       "type": "different",
       "expected": "bosing",
-      "heard": "ge"
-    },
-    {
-      "type": "different",
-      "expected": "Voila",
       "heard": "like"
     },
     {
       "type": "different",
-      "expected": "ilovasi",
+      "expected": "Voila",
       "heard": "basin"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "ilovasi",
       "heard": "Vaila"
     },
     {

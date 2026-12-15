@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 63,
-  "transcribed_word_count": 64,
-  "substitutions": 54,
-  "deletions": 2,
-  "insertions": 3,
+  "transcribed_word_count": 61,
+  "substitutions": 55,
+  "deletions": 3,
+  "insertions": 1,
   "error_count": 59,
   "word_error_rate": 0.9365,
-  "transcript": "Kariz che de aqad haqde en kireki ikisuz bar. Mashaia wa madabsaia. Farkin nemada. Mashaia yana mazali. Mad butam saia ise bar. Madabsaia yana mazasiz. Apsaia yuk digana. Endisiz aiting. Kariz dostingisiz ge kimchip shirdi, juda mazali. Qaisi buren aitasiz. Jawabne izahke yazing. Kanalge abun e boling video ge like basing. Gatap telegramda ham bar. Gotap it uz botfoy dali bolsa sa klap kwenj.",
+  "transcript": "Kariz che de aqad haqde en kireki ikisuz bar. Mashaia wa madabsaia. Farkin nemada. Mashaia yana mazali. Mad butam issaia ise bar. Madabsaia yana mazasiz. Apsaia yuk digana. Endisiz aiting. Kariz dostingisiz ke kimchip shirdi, juda mazali. Qaisi buren aitasiz. Jawabne izahke yazing. Kanalge abun e boling videoge like basing. Gotop telegram dahambar. Gotop it uz bad fajdali bolse saklap kuim.",
   "differences": [
     {
       "type": "different",
@@ -102,7 +102,7 @@
     {
       "type": "different",
       "expected": "ta'm",
-      "heard": "saia"
+      "heard": "issaia"
     },
     {
       "type": "different",
@@ -167,7 +167,7 @@
     {
       "type": "different",
       "expected": "do'stingiz",
-      "heard": "ge"
+      "heard": "ke"
     },
     {
       "type": "different",
@@ -237,72 +237,72 @@
     {
       "type": "different",
       "expected": "layk",
-      "heard": "video"
+      "heard": "videoge"
     },
     {
       "type": "different",
       "expected": "bosing",
-      "heard": "ge"
-    },
-    {
-      "type": "different",
-      "expected": "Go",
       "heard": "like"
     },
     {
       "type": "different",
-      "expected": "Topic",
+      "expected": "Go",
       "heard": "basing"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "Gatap"
+      "type": "different",
+      "expected": "Topic",
+      "heard": "Gotop"
+    },
+    {
+      "type": "different",
+      "expected": "Telegramda",
+      "heard": "telegram"
+    },
+    {
+      "type": "different",
+      "expected": "ham",
+      "heard": "dahambar"
     },
     {
       "type": "different",
       "expected": "bor",
-      "heard": "bar"
+      "heard": "Gotop"
     },
     {
       "type": "different",
       "expected": "Go",
-      "heard": "Gotap"
+      "heard": "it"
     },
     {
-      "type": "different",
+      "type": "missing",
       "expected": "Topic",
-      "heard": "it"
+      "heard": ""
     },
     {
       "type": "different",
       "expected": "bot",
-      "heard": "botfoy"
+      "heard": "bad"
     },
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "dali"
+      "heard": "fajdali"
     },
     {
       "type": "different",
       "expected": "bo'lsa",
-      "heard": "bolsa"
+      "heard": "bolse"
     },
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "sa"
+      "heard": "saklap"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "klap"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "kwenj"
+      "heard": "kuim"
     }
   ],
   "voice": "d13_gotopic",

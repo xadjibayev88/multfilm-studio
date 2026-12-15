@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 31,
-  "transcribed_word_count": 35,
-  "substitutions": 24,
+  "transcribed_word_count": 33,
+  "substitutions": 25,
   "deletions": 0,
-  "insertions": 4,
-  "error_count": 28,
-  "word_error_rate": 0.9032,
-  "transcript": "Halha ham qet elde ish izle yapsizmha. Til bil masangis, qiyin. Safar ay bilan tiln ozbek til de organi. Darsne bashlaing, ay usta sizni tek shirad. Kenalge abune boling, like basing. Faidali bolse saqlap qoyin.",
+  "insertions": 2,
+  "error_count": 27,
+  "word_error_rate": 0.871,
+  "transcript": "Halha ham qet elde ish izle yatsizmha. Til bil masangis, qiyin. Safar ay bilan tiln ozbek til de organi. Darsne başlayng, ay ustasizni tekşirad. Kenalge abunne boling, like basing. Faidali bolse saqlap qoying.",
   "differences": [
     {
       "type": "different",
@@ -32,7 +32,7 @@
     {
       "type": "extra",
       "expected": "",
-      "heard": "yapsizmha"
+      "heard": "yatsizmha"
     },
     {
       "type": "different",
@@ -82,7 +82,7 @@
     {
       "type": "different",
       "expected": "AI",
-      "heard": "bashlaing"
+      "heard": "başlayng"
     },
     {
       "type": "different",
@@ -90,64 +90,59 @@
       "heard": "ay"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "usta"
+      "type": "different",
+      "expected": "sizni",
+      "heard": "ustasizni"
     },
     {
       "type": "different",
       "expected": "tekshiradi",
-      "heard": "tek"
+      "heard": "tekşirad"
     },
     {
       "type": "different",
       "expected": "Kanalga",
-      "heard": "shirad"
-    },
-    {
-      "type": "different",
-      "expected": "obuna",
       "heard": "Kenalge"
     },
     {
       "type": "different",
-      "expected": "bo'ling",
-      "heard": "abune"
+      "expected": "obuna",
+      "heard": "abunne"
     },
     {
       "type": "different",
-      "expected": "layk",
+      "expected": "bo'ling",
       "heard": "boling"
     },
     {
       "type": "different",
-      "expected": "bosing",
+      "expected": "layk",
       "heard": "like"
     },
     {
       "type": "different",
-      "expected": "Foydali",
+      "expected": "bosing",
       "heard": "basing"
     },
     {
       "type": "different",
-      "expected": "bo'lsa",
+      "expected": "Foydali",
       "heard": "Faidali"
     },
     {
       "type": "different",
-      "expected": "saqlab",
+      "expected": "bo'lsa",
       "heard": "bolse"
     },
     {
       "type": "different",
-      "expected": "qo'ying",
+      "expected": "saqlab",
       "heard": "saqlap"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "qoyin"
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "qoying"
     }
   ],
   "voice": "d15_safar_rea",

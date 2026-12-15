@@ -2,12 +2,12 @@
   "status": "review",
   "expected_word_count": 104,
   "transcribed_word_count": 105,
-  "substitutions": 81,
+  "substitutions": 78,
   "deletions": 0,
   "insertions": 1,
-  "error_count": 82,
-  "word_error_rate": 0.7885,
-  "transcript": "Bu kampanya brenchi ile atigi ellik bikte ustara satdhe. Keingi ile esi taqsan mindan artdhe. Nima azgerdi. Tasawur kling, bir minn taqkiz yüz üçunchi ile. Kin jillet yengi kampanya açdhe. Unin kayası addi edi, ustaranin destas qaladi, tigi esi almeshadi. Tik atmas laxdhe me. Taslaysiz vayengisini kayasiz. Lekin brenchi ile atigi ellik bikte ustara wa bir yuz altmeis sakkiste tigi satdhe. Deyarli heç nersi. Bir iil atdhe. Bir minn taqkiz yüz tartenchi ilde satu taqsan mindan artdhek ustara wa bir yuz yigirme uç mindan artdhek tigi itdhe. Sekin başlaneş hale maglubiyet emes. Bazarge bazan bir iil kirek baladi. Siz neçenchi urinişte taslim balgansiz. Izakhte yazin.",
+  "error_count": 79,
+  "word_error_rate": 0.7596,
+  "transcript": "Bu kampanya brenchi ili atigi ellik bikta ustara satdhe. Keyingi ili esi taqsan mindan artdhe. Nima azgerdi. Tasavur kling, bir minn taqkiz yüz üçunchi il. Kin jillet yengi kampanya açdhe. Unin kayası addi edi, ustaranin destas qaladi, tigi esi almeshadi. Tik atmas laşdhe me. Taşlaysiz vayengisini kayasiz. Lekin brenchi ili atigi ellik bikta ustara wa bir yuz altmeş sakkiste tigi satdhe. Deyarli heç nersi. Bir yil atdhe. Bir minn taqkiz yüz tartenchi ilde satu taqsan mindan artdhek ustara wa bir yuz yigirme uç mindan artdhek tigi itdhe. Sekin başlaneş hale maglubiyet emes. Bazarge bazan bir yil kirek baladi. Siz neçenchi urinişte taslim balgansiz. Izakhte yazin.",
   "differences": [
     {
       "type": "different",
@@ -22,12 +22,12 @@
     {
       "type": "different",
       "expected": "yili",
-      "heard": "ile"
+      "heard": "ili"
     },
     {
       "type": "different",
       "expected": "bitta",
-      "heard": "bikte"
+      "heard": "bikta"
     },
     {
       "type": "different",
@@ -36,13 +36,8 @@
     },
     {
       "type": "different",
-      "expected": "Keyingi",
-      "heard": "Keingi"
-    },
-    {
-      "type": "different",
       "expected": "yili",
-      "heard": "ile"
+      "heard": "ili"
     },
     {
       "type": "different",
@@ -72,7 +67,7 @@
     {
       "type": "different",
       "expected": "Tasavvur",
-      "heard": "Tasawur"
+      "heard": "Tasavur"
     },
     {
       "type": "different",
@@ -102,7 +97,7 @@
     {
       "type": "different",
       "expected": "yil",
-      "heard": "ile"
+      "heard": "il"
     },
     {
       "type": "different",
@@ -187,7 +182,7 @@
     {
       "type": "different",
       "expected": "Tashlaysiz",
-      "heard": "laxdhe"
+      "heard": "laşdhe"
     },
     {
       "type": "different",
@@ -197,7 +192,7 @@
     {
       "type": "different",
       "expected": "yangisini",
-      "heard": "Taslaysiz"
+      "heard": "Taşlaysiz"
     },
     {
       "type": "different",
@@ -217,12 +212,12 @@
     {
       "type": "different",
       "expected": "yili",
-      "heard": "ile"
+      "heard": "ili"
     },
     {
       "type": "different",
       "expected": "bitta",
-      "heard": "bikte"
+      "heard": "bikta"
     },
     {
       "type": "different",
@@ -232,7 +227,7 @@
     {
       "type": "different",
       "expected": "oltmish",
-      "heard": "altmeis"
+      "heard": "altmeş"
     },
     {
       "type": "different",
@@ -258,11 +253,6 @@
       "type": "different",
       "expected": "narsa",
       "heard": "nersi"
-    },
-    {
-      "type": "different",
-      "expected": "yil",
-      "heard": "iil"
     },
     {
       "type": "different",
@@ -378,11 +368,6 @@
       "type": "different",
       "expected": "ba'zan",
       "heard": "bazan"
-    },
-    {
-      "type": "different",
-      "expected": "yil",
-      "heard": "iil"
     },
     {
       "type": "different",

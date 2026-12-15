@@ -1,18 +1,18 @@
 {
   "status": "review",
   "expected_word_count": 68,
-  "transcribed_word_count": 67,
-  "substitutions": 59,
-  "deletions": 1,
+  "transcribed_word_count": 66,
+  "substitutions": 60,
+  "deletions": 2,
   "insertions": 0,
-  "error_count": 60,
-  "word_error_rate": 0.8824,
-  "transcript": "Ghermanyegi iske ketyapsizmhe? Brenc' kune sizge shu uch keb kerek buladhe. Brenc' se, gute margen yana khairlitan. Ikinchse, e fyrshteyen nift yana tshunmadhim. Ucinchse, nakh aynmal, bitte yana yana birmarta iltimas. Endesiz aiting, başliq tes gapirde, sist tshunmadhingiz. Khaisi gapna aitesiz. Jawapne izakhge yazing. Kanalge abun e bolin, videoge like basing. Safar aida nemes, Ingles, Rus, Polyak, Japon ve Fransus tilare uzbek tilide. Foidali bolse saqlap kuein.",
+  "error_count": 62,
+  "word_error_rate": 0.9118,
+  "transcript": "Germanyegi iske ketyapsizmhe? Berench kunisiz geşu uç keb kerek buladhe. Berench se, gute margen yana khairlitan. Ikinch se, effeşte ienneft yana tshunmadhe. Ucinch se, nakh aynmal, bitte yana yana birmarta iltimas. Endesiz aiting, başliq tes gapirde sist tshunmadhingiz. Khaisi gapna aitesiz. Jawapne izakhge yazing. Kanalge abunne bolin, videoge like basing. Safar aida nemes, Inglis, Rus, Polyak, Japon ve Fransus tilare uzbek tilide. Fajdali bolse saklap kwen.",
   "differences": [
     {
       "type": "different",
       "expected": "Germaniyaga",
-      "heard": "Ghermanyegi"
+      "heard": "Germanyegi"
     },
     {
       "type": "different",
@@ -27,97 +27,107 @@
     {
       "type": "different",
       "expected": "Birinchi",
-      "heard": "Brenc"
+      "heard": "Berench"
     },
     {
       "type": "different",
       "expected": "kuni",
-      "heard": "kune"
+      "heard": "kunisiz"
     },
     {
       "type": "different",
       "expected": "sizga",
-      "heard": "sizge"
+      "heard": "geşu"
     },
     {
       "type": "different",
-      "expected": "gap",
+      "expected": "shu",
+      "heard": "uç"
+    },
+    {
+      "type": "different",
+      "expected": "uch",
       "heard": "keb"
     },
     {
       "type": "different",
-      "expected": "kerak",
+      "expected": "gap",
       "heard": "kerek"
     },
     {
       "type": "different",
-      "expected": "bo'ladi",
+      "expected": "kerak",
       "heard": "buladhe"
     },
     {
       "type": "different",
-      "expected": "Birinchisi",
-      "heard": "Brenc"
+      "expected": "bo'ladi",
+      "heard": "Berench"
     },
     {
       "type": "different",
-      "expected": "Guten",
+      "expected": "Birinchisi",
       "heard": "se"
     },
     {
       "type": "different",
-      "expected": "morgen",
+      "expected": "Guten",
       "heard": "gute"
     },
     {
       "type": "different",
-      "expected": "ya'ni",
+      "expected": "morgen",
       "heard": "margen"
     },
     {
       "type": "different",
-      "expected": "xayrli",
-      "heard": "yana"
-    },
-    {
-      "type": "different",
-      "expected": "tong",
-      "heard": "khairlitan"
-    },
-    {
-      "type": "different",
-      "expected": "Ikkinchisi",
-      "heard": "Ikinchse"
-    },
-    {
-      "type": "different",
-      "expected": "Ix",
-      "heard": "e"
-    },
-    {
-      "type": "different",
-      "expected": "fershteye",
-      "heard": "fyrshteyen"
-    },
-    {
-      "type": "different",
-      "expected": "nixt",
-      "heard": "nift"
-    },
-    {
-      "type": "different",
       "expected": "ya'ni",
       "heard": "yana"
     },
     {
       "type": "different",
+      "expected": "xayrli",
+      "heard": "khairlitan"
+    },
+    {
+      "type": "different",
+      "expected": "tong",
+      "heard": "Ikinch"
+    },
+    {
+      "type": "different",
+      "expected": "Ikkinchisi",
+      "heard": "se"
+    },
+    {
+      "type": "different",
+      "expected": "Ix",
+      "heard": "effeşte"
+    },
+    {
+      "type": "different",
+      "expected": "fershteye",
+      "heard": "ienneft"
+    },
+    {
+      "type": "different",
+      "expected": "nixt",
+      "heard": "yana"
+    },
+    {
+      "type": "different",
+      "expected": "ya'ni",
+      "heard": "tshunmadhe"
+    },
+    {
+      "type": "different",
       "expected": "tushunmadim",
-      "heard": "tshunmadhim"
+      "heard": "Ucinch"
     },
     {
       "type": "different",
       "expected": "Uchinchisi",
-      "heard": "Ucinchse"
+      "heard": "se"
     },
     {
       "type": "different",
@@ -212,32 +222,32 @@
     {
       "type": "different",
       "expected": "yozing",
-      "heard": "abun"
+      "heard": "abunne"
     },
     {
       "type": "different",
       "expected": "Kanalga",
-      "heard": "e"
-    },
-    {
-      "type": "different",
-      "expected": "obuna",
       "heard": "bolin"
     },
     {
       "type": "different",
-      "expected": "bo'ling",
+      "expected": "obuna",
       "heard": "videoge"
     },
     {
       "type": "different",
-      "expected": "videoga",
+      "expected": "bo'ling",
       "heard": "like"
     },
     {
       "type": "different",
-      "expected": "layk",
+      "expected": "videoga",
       "heard": "basing"
+    },
+    {
+      "type": "missing",
+      "expected": "layk",
+      "heard": ""
     },
     {
       "type": "missing",
@@ -257,7 +267,7 @@
     {
       "type": "different",
       "expected": "ingliz",
-      "heard": "Ingles"
+      "heard": "Inglis"
     },
     {
       "type": "different",
@@ -292,7 +302,7 @@
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "Foidali"
+      "heard": "Fajdali"
     },
     {
       "type": "different",
@@ -302,12 +312,12 @@
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "saqlap"
+      "heard": "saklap"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "kuein"
+      "heard": "kwen"
     }
   ],
   "voice": "d15_safar",

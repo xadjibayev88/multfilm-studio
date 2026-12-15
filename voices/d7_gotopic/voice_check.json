@@ -2,12 +2,12 @@
   "status": "review",
   "expected_word_count": 67,
   "transcribed_word_count": 73,
-  "substitutions": 51,
-  "deletions": 2,
-  "insertions": 8,
-  "error_count": 61,
-  "word_error_rate": 0.9104,
-  "transcript": "Un yakin nun, kareis che organiyat kenlarnin kope shui irde adeshad. Qaida adi, sos undash bilan tuge se, un va ii un li bilan tuge se, nun va gya. Masalan janun, chunki ja un li bilan tuge id. Iroma, chunki irom undash bilan tuge id. Endesis item, mun sosige kaise bere koshilad. Jawabne izahke yazing. Kanalge abune boling, videoge like basing. Gotop telegram dahambar. Gotop id uz bad vaida li bulse saklab ku'in.",
+  "substitutions": 52,
+  "deletions": 1,
+  "insertions": 7,
+  "error_count": 60,
+  "word_error_rate": 0.8955,
+  "transcript": "Un yakin nun, kareis che organiyatkanlernin kopes shui irde adeshad. Qaida adi, sos undash bilan tuge se, un va ii un li bilan tuge se, nun va gya. Masalan janun, chunki ja un li bilan tuge id. Iroma, chunki irom undash bilan tuge id. Endesis item, mun sosige kaise bere koshilad. Jawabne izahke yazing. Kanalge abun e boling, videoge like basing. Gotop telegram dahambar. Gotop id uz bad vaida li bolse saklap kuyin.",
   "differences": [
     {
       "type": "different",
@@ -27,46 +27,41 @@
     {
       "type": "different",
       "expected": "ko'pi",
-      "heard": "organiyat"
+      "heard": "organiyatkanlernin"
     },
     {
       "type": "different",
       "expected": "shu",
-      "heard": "kenlarnin"
+      "heard": "kopes"
     },
     {
       "type": "different",
       "expected": "yerda",
-      "heard": "kope"
-    },
-    {
-      "type": "different",
-      "expected": "adashadi",
       "heard": "shui"
     },
     {
       "type": "different",
-      "expected": "Qoida",
+      "expected": "adashadi",
       "heard": "irde"
     },
     {
       "type": "different",
-      "expected": "oddiy",
+      "expected": "Qoida",
       "heard": "adeshad"
     },
     {
       "type": "different",
-      "expected": "So'z",
+      "expected": "oddiy",
       "heard": "Qaida"
     },
     {
       "type": "different",
-      "expected": "undosh",
+      "expected": "So'z",
       "heard": "adi"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "undosh",
       "heard": "sos"
     },
     {
@@ -227,57 +222,57 @@
     {
       "type": "different",
       "expected": "obuna",
-      "heard": "abune"
+      "heard": "abun"
     },
     {
       "type": "different",
       "expected": "bo'ling",
-      "heard": "boling"
+      "heard": "e"
     },
     {
       "type": "different",
       "expected": "videoga",
-      "heard": "videoge"
+      "heard": "boling"
     },
     {
       "type": "different",
       "expected": "layk",
-      "heard": "like"
+      "heard": "videoge"
     },
     {
       "type": "different",
       "expected": "bosing",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
       "heard": "basing"
     },
     {
       "type": "different",
-      "expected": "Go",
-      "heard": "Gotop"
-    },
-    {
-      "type": "different",
       "expected": "Topic",
-      "heard": "telegram"
+      "heard": "Gotop"
     },
     {
       "type": "different",
       "expected": "Telegramda",
-      "heard": "dahambar"
+      "heard": "telegram"
     },
     {
       "type": "different",
       "expected": "ham",
-      "heard": "Gotop"
+      "heard": "dahambar"
     },
     {
       "type": "different",
       "expected": "bor",
-      "heard": "id"
+      "heard": "Gotop"
     },
     {
-      "type": "missing",
+      "type": "different",
       "expected": "Go",
-      "heard": ""
+      "heard": "id"
     },
     {
       "type": "missing",
@@ -302,17 +297,17 @@
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "bulse"
+      "heard": "bolse"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "saklab"
+      "heard": "saklap"
     },
     {
       "type": "extra",
       "expected": "",
-      "heard": "ku'in"
+      "heard": "kuyin"
     }
   ],
   "voice": "d7_gotopic",

@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 68,
-  "transcribed_word_count": 74,
-  "substitutions": 55,
-  "deletions": 1,
-  "insertions": 7,
-  "error_count": 63,
-  "word_error_rate": 0.9265,
-  "transcript": "Nar staplaas ke yakinlashdi. Stopna uzakrakka surasiz me? Bu trader larnin enqup uchraydigan hatası. Staplaas savdadan aldan, savuk bashta qoyladi. Unhe zarar tamange surush rejjane buzadi. Kicik zarar kette zarar geaylenadi. Qaida adi, stopna zarar tamange hech kachansur main. Fakat fayde tamange khmae uchun. Kanalge abun e bolin, video ge like basin. Apextradi ir telegramda ham bar, Apextradi uz bot fayda li bolsa, sakh lab qoyin. Savdoh hafli, fakat yukochke tayorma ablaq belan ishlayn.",
+  "transcribed_word_count": 73,
+  "substitutions": 60,
+  "deletions": 0,
+  "insertions": 5,
+  "error_count": 65,
+  "word_error_rate": 0.9559,
+  "transcript": "Nar staplaas ke yakinlashdi. Stopna uzak rakka surasiz me. Bu trader larnin enkub uchraydigan hatası. Staplaas savdadan aldan, savuk bashta qoyladi. Unne zarar tamange surush rejjane buzadi. Kicik zarar kette zarar geaylenadi. Qaida adi, stopna zarar tamange hech kachansur main. Fakat fayde tamange khmae uchun. Kanalge abun e bolin, video ge like basin. Apehtradi ir telegramda han bar, apehtradi uzbat fayda li bolsa saklap qoyin. Savdak hafli, fakat yukochke tayar mableq belan ishlayn.",
   "differences": [
     {
       "type": "different",
@@ -37,7 +37,12 @@
     {
       "type": "different",
       "expected": "surasizmi",
-      "heard": "uzakrakka"
+      "heard": "uzak"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "rakka"
     },
     {
       "type": "extra",
@@ -62,7 +67,7 @@
     {
       "type": "different",
       "expected": "ko'p",
-      "heard": "enqup"
+      "heard": "enkub"
     },
     {
       "type": "different",
@@ -102,7 +107,7 @@
     {
       "type": "different",
       "expected": "Uni",
-      "heard": "Unhe"
+      "heard": "Unne"
     },
     {
       "type": "different",
@@ -225,59 +230,64 @@
       "heard": "like"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "Telegramda",
       "heard": "basin"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "Apextradi"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "ir"
+      "type": "different",
+      "expected": "ham",
+      "heard": "Apehtradi"
     },
     {
       "type": "different",
       "expected": "bor",
-      "heard": "bar"
+      "heard": "ir"
     },
     {
       "type": "different",
       "expected": "Apex",
-      "heard": "Apextradi"
+      "heard": "telegramda"
     },
     {
-      "type": "missing",
+      "type": "different",
       "expected": "Trade",
-      "heard": ""
+      "heard": "han"
+    },
+    {
+      "type": "different",
+      "expected": "Uz",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "bot",
+      "heard": "apehtradi"
     },
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "fayda"
+      "heard": "uzbat"
     },
     {
       "type": "different",
       "expected": "bo'lsa",
-      "heard": "li"
+      "heard": "fayda"
     },
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "bolsa"
+      "heard": "li"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "sakh"
+      "heard": "bolsa"
     },
     {
       "type": "different",
       "expected": "Savdo",
-      "heard": "lab"
+      "heard": "saklap"
     },
     {
       "type": "different",
@@ -287,7 +297,7 @@
     {
       "type": "different",
       "expected": "faqat",
-      "heard": "Savdoh"
+      "heard": "Savdak"
     },
     {
       "type": "different",
@@ -307,12 +317,12 @@
     {
       "type": "different",
       "expected": "bilan",
-      "heard": "tayorma"
+      "heard": "tayar"
     },
     {
       "type": "different",
       "expected": "ishlang",
-      "heard": "ablaq"
+      "heard": "mableq"
     },
     {
       "type": "extra",
