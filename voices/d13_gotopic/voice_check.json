@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 63,
-  "transcribed_word_count": 62,
+  "transcribed_word_count": 64,
   "substitutions": 54,
   "deletions": 2,
-  "insertions": 1,
-  "error_count": 57,
-  "word_error_rate": 0.9048,
-  "transcript": "Kariz che de aqat haqde en kireki ikisuz bar. Mashaia wa madabsaia. Farkin nemada. Mashaia yana mazali. Mad butam saia ise bar. Madabsaia yana mazasiz. Apsaia yuk digene. Endisiz aiting. Kariz dostingisiz ge kimchip shirde, juda mazali. Qaisi buren aitasiz. Jawabne izahke yazing. Kanalge abune boling video ge like basing. Gatap telegramda ham bar. Gatap et uz botfoy dali bolsa sakhlaq kwen.",
+  "insertions": 3,
+  "error_count": 59,
+  "word_error_rate": 0.9365,
+  "transcript": "Kariz che de aqad haqde en kireki ikisuz bar. Mashaia wa madabsaia. Farkin nemada. Mashaia yana mazali. Mad butam saia ise bar. Madabsaia yana mazasiz. Apsaia yuk digana. Endisiz aiting. Kariz dostingisiz ge kimchip shirdi, juda mazali. Qaisi buren aitasiz. Jawabne izahke yazing. Kanalge abun e boling video ge like basing. Gatap telegramda ham bar. Gotap it uz botfoy dali bolsa sa klap kwenj.",
   "differences": [
     {
       "type": "different",
@@ -27,7 +27,7 @@
     {
       "type": "different",
       "expected": "eng",
-      "heard": "aqat"
+      "heard": "aqad"
     },
     {
       "type": "different",
@@ -142,7 +142,7 @@
     {
       "type": "different",
       "expected": "degani",
-      "heard": "digene"
+      "heard": "digana"
     },
     {
       "type": "different",
@@ -177,7 +177,7 @@
     {
       "type": "different",
       "expected": "kimchi",
-      "heard": "shirde"
+      "heard": "shirdi"
     },
     {
       "type": "missing",
@@ -222,36 +222,41 @@
     {
       "type": "different",
       "expected": "obuna",
-      "heard": "abune"
+      "heard": "abun"
     },
     {
       "type": "different",
       "expected": "bo'ling",
-      "heard": "boling"
+      "heard": "e"
     },
     {
       "type": "different",
       "expected": "videoga",
-      "heard": "video"
+      "heard": "boling"
     },
     {
       "type": "different",
       "expected": "layk",
-      "heard": "ge"
+      "heard": "video"
     },
     {
       "type": "different",
       "expected": "bosing",
-      "heard": "like"
+      "heard": "ge"
     },
     {
       "type": "different",
       "expected": "Go",
-      "heard": "basing"
+      "heard": "like"
     },
     {
       "type": "different",
       "expected": "Topic",
+      "heard": "basing"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "Gatap"
     },
     {
@@ -262,12 +267,12 @@
     {
       "type": "different",
       "expected": "Go",
-      "heard": "Gatap"
+      "heard": "Gotap"
     },
     {
       "type": "different",
       "expected": "Topic",
-      "heard": "et"
+      "heard": "it"
     },
     {
       "type": "different",
@@ -287,12 +292,17 @@
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "sakhlaq"
+      "heard": "sa"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "kwen"
+      "heard": "klap"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "kwenj"
     }
   ],
   "voice": "d13_gotopic",

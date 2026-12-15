@@ -1,0 +1,159 @@
+{
+  "status": "review",
+  "expected_word_count": 31,
+  "transcribed_word_count": 35,
+  "substitutions": 24,
+  "deletions": 0,
+  "insertions": 4,
+  "error_count": 28,
+  "word_error_rate": 0.9032,
+  "transcript": "Halha ham qet elde ish izle yapsizmha. Til bil masangis, qiyin. Safar ay bilan tiln ozbek til de organi. Darsne bashlaing, ay usta sizni tek shirad. Kenalge abune boling, like basing. Faidali bolse saqlap qoyin.",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Hali",
+      "heard": "Halha"
+    },
+    {
+      "type": "different",
+      "expected": "chet",
+      "heard": "qet"
+    },
+    {
+      "type": "different",
+      "expected": "elda",
+      "heard": "elde"
+    },
+    {
+      "type": "different",
+      "expected": "izlayapsizmi",
+      "heard": "izle"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "yapsizmha"
+    },
+    {
+      "type": "different",
+      "expected": "bilmasangiz",
+      "heard": "bil"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "masangis"
+    },
+    {
+      "type": "different",
+      "expected": "AI",
+      "heard": "ay"
+    },
+    {
+      "type": "different",
+      "expected": "tilni",
+      "heard": "tiln"
+    },
+    {
+      "type": "different",
+      "expected": "o'zbek",
+      "heard": "ozbek"
+    },
+    {
+      "type": "different",
+      "expected": "tilida",
+      "heard": "til"
+    },
+    {
+      "type": "different",
+      "expected": "o'rganing",
+      "heard": "de"
+    },
+    {
+      "type": "different",
+      "expected": "Darsni",
+      "heard": "organi"
+    },
+    {
+      "type": "different",
+      "expected": "boshlang",
+      "heard": "Darsne"
+    },
+    {
+      "type": "different",
+      "expected": "AI",
+      "heard": "bashlaing"
+    },
+    {
+      "type": "different",
+      "expected": "ustoz",
+      "heard": "ay"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "usta"
+    },
+    {
+      "type": "different",
+      "expected": "tekshiradi",
+      "heard": "tek"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "shirad"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "Kenalge"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "abune"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "boling"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "basing"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "Faidali"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "bolse"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "saqlap"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "qoyin"
+    }
+  ],
+  "voice": "d15_safar_rea",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}

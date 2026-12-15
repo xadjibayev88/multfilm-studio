@@ -1,18 +1,18 @@
 {
   "status": "review",
   "expected_word_count": 58,
-  "transcribed_word_count": 54,
+  "transcribed_word_count": 60,
   "substitutions": 44,
-  "deletions": 5,
-  "insertions": 1,
-  "error_count": 50,
-  "word_error_rate": 0.8621,
-  "transcript": "kareya de dokaungi kirdingis nafna kanda isoraisis iga almayya yana bu kanche iga bu almayya isa kanche satu chaytadi manvanyya yana on minvan endisiz aiting iga almayya naman angledad bu nima yaki bu kanche jawabne izahke yazing kanalge abune bolin videoge like basing gataap telegramda ham bar gataapet uz bat faydali bolse saqlab koing",
+  "deletions": 4,
+  "insertions": 6,
+  "error_count": 54,
+  "word_error_rate": 0.931,
+  "transcript": "Kareya de dukange kirdingis Narfna kandesoraisis Iga almayya Yana bu kanche Iga bu almayya esa kanche Satu chaytadi manvanyya Yana on minvan Endisiz aiting Iga almayya naman angletad Bu nima yaki bu kanche Jawabne izahke yazing Kanalge abune bolin videoge like basing Gatap telegramda ham bar Gatap et uz bat faydali bolse saklap koing Os bot faydali bolse saklap koing",
   "differences": [
     {
       "type": "different",
       "expected": "Koreyada",
-      "heard": "kareya"
+      "heard": "Kareya"
     },
     {
       "type": "different",
@@ -22,7 +22,7 @@
     {
       "type": "different",
       "expected": "kirdingiz",
-      "heard": "dokaungi"
+      "heard": "dukange"
     },
     {
       "type": "different",
@@ -32,32 +32,27 @@
     {
       "type": "different",
       "expected": "qanday",
-      "heard": "nafna"
+      "heard": "Narfna"
     },
     {
       "type": "different",
       "expected": "so'raysiz",
-      "heard": "kanda"
+      "heard": "kandesoraisis"
     },
     {
       "type": "different",
       "expected": "Igo",
-      "heard": "isoraisis"
+      "heard": "Iga"
     },
     {
       "type": "different",
       "expected": "olmayeyo",
-      "heard": "iga"
+      "heard": "almayya"
     },
     {
       "type": "different",
       "expected": "Ya'ni",
-      "heard": "almayya"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "yana"
+      "heard": "Yana"
     },
     {
       "type": "different",
@@ -67,17 +62,12 @@
     {
       "type": "different",
       "expected": "Igo",
-      "heard": "iga"
+      "heard": "Iga"
     },
     {
       "type": "different",
       "expected": "olmayeyo",
       "heard": "almayya"
-    },
-    {
-      "type": "different",
-      "expected": "esa",
-      "heard": "isa"
     },
     {
       "type": "different",
@@ -87,7 +77,7 @@
     {
       "type": "different",
       "expected": "Sotuvchi",
-      "heard": "satu"
+      "heard": "Satu"
     },
     {
       "type": "different",
@@ -102,7 +92,7 @@
     {
       "type": "different",
       "expected": "voniyeyo",
-      "heard": "yana"
+      "heard": "Yana"
     },
     {
       "type": "different",
@@ -117,7 +107,7 @@
     {
       "type": "different",
       "expected": "ming",
-      "heard": "endisiz"
+      "heard": "Endisiz"
     },
     {
       "type": "different",
@@ -127,7 +117,7 @@
     {
       "type": "different",
       "expected": "Endi",
-      "heard": "iga"
+      "heard": "Iga"
     },
     {
       "type": "different",
@@ -142,7 +132,7 @@
     {
       "type": "different",
       "expected": "igo",
-      "heard": "angledad"
+      "heard": "angletad"
     },
     {
       "type": "missing",
@@ -172,7 +162,7 @@
     {
       "type": "different",
       "expected": "Javobni",
-      "heard": "jawabne"
+      "heard": "Jawabne"
     },
     {
       "type": "different",
@@ -187,7 +177,7 @@
     {
       "type": "different",
       "expected": "Kanalga",
-      "heard": "kanalge"
+      "heard": "Kanalge"
     },
     {
       "type": "different",
@@ -217,7 +207,7 @@
     {
       "type": "different",
       "expected": "Go",
-      "heard": "gataap"
+      "heard": "Gatap"
     },
     {
       "type": "missing",
@@ -232,17 +222,42 @@
     {
       "type": "different",
       "expected": "Go",
-      "heard": "gataapet"
-    },
-    {
-      "type": "missing",
-      "expected": "Topic",
-      "heard": ""
+      "heard": "Gatap"
     },
     {
       "type": "different",
-      "expected": "bot",
+      "expected": "Topic",
+      "heard": "et"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "bat"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "faydali"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "bolse"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "saklap"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "koing"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "Os"
     },
     {
       "type": "different",
@@ -253,6 +268,11 @@
       "type": "different",
       "expected": "bo'lsa",
       "heard": "bolse"
+    },
+    {
+      "type": "different",
+      "expected": "saqlab",
+      "heard": "saklap"
     },
     {
       "type": "different",

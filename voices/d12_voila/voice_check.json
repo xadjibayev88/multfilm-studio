@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 46,
-  "transcribed_word_count": 54,
-  "substitutions": 39,
+  "transcribed_word_count": 55,
+  "substitutions": 38,
   "deletions": 0,
-  "insertions": 8,
+  "insertions": 9,
   "error_count": 47,
   "word_error_rate": 1.0217,
-  "transcript": "Fransus che iltimas khanday bulad. Uchita variant, Mersi, Sylwople ya ki pardan. Jawabing izne izahke yazing, kien tekshering. Tugresi, Sylwople. Dukanda, kafede har sorawdan kien aytelad. Mersi e se rahmat. Pardan, ke ciresis. Kanalge abun e bolin, video ge like basing. Vaile ilawas e telegramda ham bar, vaile ay bad faydali bolse saklap qoying.",
+  "transcript": "Fransus ce iltimas khanday bulad. Uchita variant, Mersi, Sylwople ya ki pardan. Jawabing izne izahke yazing, kien tekshering. Tugresi, Sylwople. Dukanda kafede har sorawdan kien aytelad. Mersi e se rahmat. Pardan, ke ciresis. Kanalge abun e bolin, video ge like basing. Vaila ilawas e telegramda ham bar, vaila e bot fayda li bolse saklap qoying.",
   "differences": [
     {
       "type": "different",
@@ -17,7 +17,7 @@
     {
       "type": "different",
       "expected": "iltimos",
-      "heard": "che"
+      "heard": "ce"
     },
     {
       "type": "different",
@@ -192,7 +192,7 @@
     {
       "type": "extra",
       "expected": "",
-      "heard": "Vaile"
+      "heard": "Vaila"
     },
     {
       "type": "extra",
@@ -212,36 +212,36 @@
     {
       "type": "different",
       "expected": "Voila",
-      "heard": "vaile"
+      "heard": "vaila"
     },
     {
       "type": "different",
       "expected": "AI",
-      "heard": "ay"
-    },
-    {
-      "type": "different",
-      "expected": "bot",
-      "heard": "bad"
+      "heard": "e"
     },
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "faydali"
+      "heard": "fayda"
     },
     {
       "type": "different",
       "expected": "bo'lsa",
-      "heard": "bolse"
+      "heard": "li"
     },
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "saklap"
+      "heard": "bolse"
     },
     {
       "type": "different",
       "expected": "qo'ying",
+      "heard": "saklap"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "qoying"
     }
   ],

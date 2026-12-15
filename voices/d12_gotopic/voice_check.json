@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 59,
-  "transcribed_word_count": 68,
-  "substitutions": 50,
+  "transcribed_word_count": 62,
+  "substitutions": 57,
   "deletions": 0,
-  "insertions": 9,
-  "error_count": 59,
-  "word_error_rate": 1.0,
-  "transcript": "Qareis qe de rahmat iqqil aytilad, gamsa xamnide ve gamawaya, farkin mimad e, gamsa xamnide rasmi, duqan de ustaske na tanish adamge aytilad, gamawaya xam khormatli lekin sami mirak, tanish adamge ham keski aytesis. Indises ayting, kafede aficient kofe alip kelde. Qaisi brenna aytesis, jawapne izakhe yazing, kanalge abune boling, videoge like basing, go top telegram de hambar, go top it uz bot fajda li bolse saklab ku'in.",
+  "insertions": 3,
+  "error_count": 60,
+  "word_error_rate": 1.0169,
+  "transcript": "Qareis qe de rahmat iqqil aytilad. Gamsa xamnide wa gamawaya. Farka nimad e. Gamsa xamnide rasmi. Dukanda ustaske na tanish adamge aytilad. Gamawaya xam khurmatli, lekin sami mirak. Tanish adamge hamkeski aytesis. Indesis ayting, kefede aficient kofi alip kelde. Qaisa brenna aytesis. Jawapne izakhe yazing. Kanalge abune boling, videoge like basing. Gatap telegram dahambar. Gatap it uz bad fajdali bolse saklap kuying.",
   "differences": [
     {
       "type": "different",
@@ -37,7 +37,7 @@
     {
       "type": "different",
       "expected": "aytiladi",
-      "heard": "gamsa"
+      "heard": "Gamsa"
     },
     {
       "type": "different",
@@ -47,7 +47,7 @@
     {
       "type": "different",
       "expected": "va",
-      "heard": "ve"
+      "heard": "wa"
     },
     {
       "type": "different",
@@ -57,12 +57,12 @@
     {
       "type": "different",
       "expected": "Farqi",
-      "heard": "farkin"
+      "heard": "Farka"
     },
     {
       "type": "different",
       "expected": "nimada",
-      "heard": "mimad"
+      "heard": "nimad"
     },
     {
       "type": "different",
@@ -72,7 +72,7 @@
     {
       "type": "different",
       "expected": "rasmiy",
-      "heard": "gamsa"
+      "heard": "Gamsa"
     },
     {
       "type": "different",
@@ -87,192 +87,197 @@
     {
       "type": "different",
       "expected": "notanish",
-      "heard": "duqan"
+      "heard": "Dukanda"
     },
     {
       "type": "different",
       "expected": "odamga",
-      "heard": "de"
-    },
-    {
-      "type": "different",
-      "expected": "aytiladi",
       "heard": "ustaske"
     },
     {
       "type": "different",
-      "expected": "Gomawoyo",
+      "expected": "aytiladi",
       "heard": "na"
     },
     {
       "type": "different",
-      "expected": "ham",
+      "expected": "Gomawoyo",
       "heard": "tanish"
     },
     {
       "type": "different",
-      "expected": "hurmatli",
+      "expected": "ham",
       "heard": "adamge"
     },
     {
-      "type": "extra",
-      "expected": "",
+      "type": "different",
+      "expected": "hurmatli",
       "heard": "aytilad"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "gamawaya"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "xam"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "khormatli"
+      "type": "different",
+      "expected": "lekin",
+      "heard": "Gamawaya"
     },
     {
       "type": "different",
       "expected": "samimiyroq",
-      "heard": "sami"
+      "heard": "xam"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "mirak"
+      "type": "different",
+      "expected": "Tanish",
+      "heard": "khurmatli"
     },
     {
       "type": "different",
       "expected": "odamga",
-      "heard": "adamge"
+      "heard": "lekin"
     },
     {
       "type": "different",
       "expected": "hamkasbga",
-      "heard": "ham"
+      "heard": "sami"
     },
     {
       "type": "different",
       "expected": "aytasiz",
-      "heard": "keski"
+      "heard": "mirak"
     },
     {
       "type": "different",
       "expected": "Endi",
-      "heard": "aytesis"
+      "heard": "Tanish"
     },
     {
       "type": "different",
       "expected": "siz",
-      "heard": "Indises"
+      "heard": "adamge"
+    },
+    {
+      "type": "different",
+      "expected": "ayting",
+      "heard": "hamkeski"
     },
     {
       "type": "different",
       "expected": "kafeda",
-      "heard": "kafede"
-    },
-    {
-      "type": "different",
-      "expected": "ofitsiant",
-      "heard": "aficient"
-    },
-    {
-      "type": "different",
-      "expected": "olib",
-      "heard": "alip"
-    },
-    {
-      "type": "different",
-      "expected": "keldi",
-      "heard": "kelde"
-    },
-    {
-      "type": "different",
-      "expected": "Qaysi",
-      "heard": "Qaisi"
-    },
-    {
-      "type": "different",
-      "expected": "birini",
-      "heard": "brenna"
-    },
-    {
-      "type": "different",
-      "expected": "aytasiz",
       "heard": "aytesis"
     },
     {
       "type": "different",
+      "expected": "ofitsiant",
+      "heard": "Indesis"
+    },
+    {
+      "type": "different",
+      "expected": "kofe",
+      "heard": "ayting"
+    },
+    {
+      "type": "different",
+      "expected": "olib",
+      "heard": "kefede"
+    },
+    {
+      "type": "different",
+      "expected": "keldi",
+      "heard": "aficient"
+    },
+    {
+      "type": "different",
+      "expected": "Qaysi",
+      "heard": "kofi"
+    },
+    {
+      "type": "different",
+      "expected": "birini",
+      "heard": "alip"
+    },
+    {
+      "type": "different",
+      "expected": "aytasiz",
+      "heard": "kelde"
+    },
+    {
+      "type": "different",
       "expected": "Javobni",
-      "heard": "jawapne"
+      "heard": "Qaisa"
     },
     {
       "type": "different",
       "expected": "izohga",
-      "heard": "izakhe"
+      "heard": "brenna"
     },
     {
       "type": "different",
       "expected": "yozing",
-      "heard": "yazing"
+      "heard": "aytesis"
     },
     {
       "type": "different",
       "expected": "Kanalga",
-      "heard": "kanalge"
+      "heard": "Jawapne"
     },
     {
       "type": "different",
       "expected": "obuna",
-      "heard": "abune"
+      "heard": "izakhe"
     },
     {
       "type": "different",
       "expected": "bo'ling",
-      "heard": "boling"
+      "heard": "yazing"
     },
     {
       "type": "different",
       "expected": "videoga",
-      "heard": "videoge"
+      "heard": "Kanalge"
     },
     {
       "type": "different",
       "expected": "layk",
-      "heard": "like"
+      "heard": "abune"
     },
     {
       "type": "different",
       "expected": "bosing",
-      "heard": "basing"
+      "heard": "boling"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
+      "heard": "videoge"
     },
     {
       "type": "different",
       "expected": "Topic",
-      "heard": "top"
+      "heard": "like"
     },
     {
       "type": "different",
       "expected": "Telegramda",
-      "heard": "telegram"
+      "heard": "basing"
     },
     {
       "type": "different",
       "expected": "ham",
-      "heard": "de"
+      "heard": "Gatap"
     },
     {
       "type": "different",
       "expected": "bor",
-      "heard": "hambar"
+      "heard": "telegram"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
+      "heard": "dahambar"
     },
     {
       "type": "different",
       "expected": "Topic",
-      "heard": "top"
+      "heard": "Gatap"
     },
     {
       "type": "extra",
@@ -281,28 +286,28 @@
     },
     {
       "type": "different",
+      "expected": "bot",
+      "heard": "bad"
+    },
+    {
+      "type": "different",
       "expected": "Foydali",
-      "heard": "fajda"
+      "heard": "fajdali"
     },
     {
       "type": "different",
       "expected": "bo'lsa",
-      "heard": "li"
-    },
-    {
-      "type": "different",
-      "expected": "saqlab",
       "heard": "bolse"
     },
     {
       "type": "different",
-      "expected": "qo'ying",
-      "heard": "saklab"
+      "expected": "saqlab",
+      "heard": "saklap"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "ku'in"
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "kuying"
     }
   ],
   "voice": "d12_gotopic",

@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 90,
-  "transcribed_word_count": 87,
-  "substitutions": 72,
-  "deletions": 4,
-  "insertions": 1,
+  "transcribed_word_count": 90,
+  "substitutions": 73,
+  "deletions": 2,
+  "insertions": 2,
   "error_count": 77,
   "word_error_rate": 0.8556,
-  "transcript": "Bir adam adi tashlarne satyp milyane ebaldi. Khande klip, bir min taqqiz 175-ci yil. Geri dal degen Amerikalik dokanlarge adi tashna alip chti. Ha adi tash, o unge Petroak, yanyi ui haywana tash dep nam berdi. Har bir tash hawa teşkil yi kutige salendi. Ichide ise parvarish qallanmasi baredi. Narghe tahminan tort dolla. Adamlar kulishte wa satyp alishte. Bir nece ay ichide tahminan bir yarem milyane tash satylde. Dal milyane ebaldi. Tashning aza adi ed. Adamlar hazilne vaqqa yanyi satyp aldi. Sizi mehne satgen balardingis. Izakhte yazing.",
+  "transcript": "Bir adam adi tashlarna satyp milyaneh baldi. Khande klip. Bir min taqqiz yuz yetmish besinchi yil. Geri dal degen Amerikalik dokanlarge adi tashna alip chti. Ha, adi tash. O unge Petroq, yane ui haywana tash dep nan berdi. Har bir tash khawa teşkil yi kutige salendi. Ichide ise parvarish qallanmasi baredi. Narghe tahminan tort dolla. Adamlar kulishti wa satyp alishti. Bir neche a iqide tahminan ber yarem milyane tash satyldi. Dal milyaneh baldi. Tashning aze adi ed. Adamlar hazilne wa khqa yane satyp aldi. Sizn mehne satken balardingis. Izaxte yazin.",
   "differences": [
     {
       "type": "different",
@@ -22,7 +22,7 @@
     {
       "type": "different",
       "expected": "toshlarni",
-      "heard": "tashlarne"
+      "heard": "tashlarna"
     },
     {
       "type": "different",
@@ -32,12 +32,12 @@
     {
       "type": "different",
       "expected": "millioner",
-      "heard": "milyane"
+      "heard": "milyaneh"
     },
     {
       "type": "different",
       "expected": "bo'ldi",
-      "heard": "ebaldi"
+      "heard": "baldi"
     },
     {
       "type": "different",
@@ -61,18 +61,8 @@
     },
     {
       "type": "different",
-      "expected": "yuz",
-      "heard": "175-ci"
-    },
-    {
-      "type": "missing",
-      "expected": "yetmish",
-      "heard": ""
-    },
-    {
-      "type": "missing",
       "expected": "beshinchi",
-      "heard": ""
+      "heard": "besinchi"
     },
     {
       "type": "different",
@@ -117,7 +107,7 @@
     {
       "type": "different",
       "expected": "U",
-      "heard": "o"
+      "heard": "O"
     },
     {
       "type": "different",
@@ -127,12 +117,12 @@
     {
       "type": "different",
       "expected": "Pet",
-      "heard": "Petroak"
+      "heard": "Petroq"
     },
     {
       "type": "different",
       "expected": "Rok",
-      "heard": "yanyi"
+      "heard": "yane"
     },
     {
       "type": "different",
@@ -157,7 +147,7 @@
     {
       "type": "different",
       "expected": "deb",
-      "heard": "nam"
+      "heard": "nan"
     },
     {
       "type": "missing",
@@ -172,7 +162,7 @@
     {
       "type": "different",
       "expected": "havo",
-      "heard": "hawa"
+      "heard": "khawa"
     },
     {
       "type": "different",
@@ -242,7 +232,7 @@
     {
       "type": "different",
       "expected": "Odamlar",
-      "heard": "kulishte"
+      "heard": "kulishti"
     },
     {
       "type": "different",
@@ -257,7 +247,7 @@
     {
       "type": "different",
       "expected": "sotib",
-      "heard": "alishte"
+      "heard": "alishti"
     },
     {
       "type": "missing",
@@ -267,22 +257,27 @@
     {
       "type": "different",
       "expected": "necha",
-      "heard": "nece"
+      "heard": "neche"
     },
     {
       "type": "different",
       "expected": "oy",
-      "heard": "ay"
+      "heard": "a"
     },
     {
       "type": "different",
       "expected": "ichida",
-      "heard": "ichide"
+      "heard": "iqide"
     },
     {
       "type": "different",
       "expected": "taxminan",
       "heard": "tahminan"
+    },
+    {
+      "type": "different",
+      "expected": "bir",
+      "heard": "ber"
     },
     {
       "type": "different",
@@ -302,17 +297,17 @@
     {
       "type": "different",
       "expected": "sotildi",
-      "heard": "satylde"
+      "heard": "satyldi"
     },
     {
       "type": "different",
       "expected": "millioner",
-      "heard": "milyane"
+      "heard": "milyaneh"
     },
     {
       "type": "different",
       "expected": "bo'ldi",
-      "heard": "ebaldi"
+      "heard": "baldi"
     },
     {
       "type": "different",
@@ -322,7 +317,7 @@
     {
       "type": "different",
       "expected": "o'zi",
-      "heard": "aza"
+      "heard": "aze"
     },
     {
       "type": "different",
@@ -347,52 +342,57 @@
     {
       "type": "different",
       "expected": "va",
-      "heard": "vaqqa"
+      "heard": "wa"
     },
     {
       "type": "different",
       "expected": "hikoyani",
-      "heard": "yanyi"
+      "heard": "khqa"
     },
     {
       "type": "different",
       "expected": "sotib",
-      "heard": "satyp"
+      "heard": "yane"
     },
     {
       "type": "different",
       "expected": "oldi",
-      "heard": "aldi"
+      "heard": "satyp"
     },
     {
       "type": "different",
       "expected": "Siz",
-      "heard": "Sizi"
+      "heard": "aldi"
     },
     {
       "type": "different",
       "expected": "nimani",
-      "heard": "mehne"
+      "heard": "Sizn"
     },
     {
       "type": "different",
       "expected": "sotgan",
-      "heard": "satgen"
+      "heard": "mehne"
     },
     {
       "type": "different",
       "expected": "bo'lardingiz",
-      "heard": "balardingis"
+      "heard": "satken"
     },
     {
       "type": "different",
       "expected": "Izohda",
-      "heard": "Izakhte"
+      "heard": "balardingis"
     },
     {
       "type": "different",
       "expected": "yozing",
-      "heard": "yazing"
+      "heard": "Izaxte"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "yazin"
     }
   ],
   "voice": "petrock",

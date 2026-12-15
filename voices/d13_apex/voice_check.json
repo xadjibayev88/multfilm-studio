@@ -2,12 +2,12 @@
   "status": "review",
   "expected_word_count": 71,
   "transcribed_word_count": 74,
-  "substitutions": 55,
+  "substitutions": 54,
   "deletions": 1,
   "insertions": 4,
-  "error_count": 60,
-  "word_error_rate": 0.8451,
-  "transcript": "Savdage kirishtan aldın ozingizge bitte saval bering. Kanche tavakyal kliyapman wa kanche ktiyapman. Bu risk wa fayda nispatı. Masalan stop loss on dollar makhsat yigirma dollar. Nispat birge ikki. Agar makhsat stopdan ham yakim bolsa bunde savdane utgezeb yubarga makul. Nispatna har savdadan aldın xsopleng. Kanalge abun e boling videoge like bolsing. Apeght radir telegramda ham bar, apeght radir uzbot fayda li bolsa saqlap koing. Savdah hafli, fakat yukkot shke tayar maablaq bilan ishling.",
+  "error_count": 59,
+  "word_error_rate": 0.831,
+  "transcript": "Savdage kirishtan aldın ozingizge bitte saval bering. Kanche tavakyal kliyapman wa kanche ktiyapman. Bu risk wa fayda nispatı. Masalan stop loss on dollar makhsat yigirma dollar. Nispat birge ikki. Agar makhsat stopdan ham yakim bolsa bunde savdane utgezeb yubarga makul. Nispatna har savdadan aldın xsopleng. Kanalge abun e boling videoge like bolsing. Apeght radir telegramda ham bor. Apeght radir uzbot fayda li bolsa saqlap koing. Savdah hafli, fakat yukkot shke tayyorma ablaq bilan ishling.",
   "differences": [
     {
       "type": "different",
@@ -226,13 +226,8 @@
     },
     {
       "type": "different",
-      "expected": "bor",
-      "heard": "bar"
-    },
-    {
-      "type": "different",
       "expected": "Apex",
-      "heard": "apeght"
+      "heard": "Apeght"
     },
     {
       "type": "different",
@@ -297,12 +292,12 @@
     {
       "type": "different",
       "expected": "mablag",
-      "heard": "tayar"
+      "heard": "tayyorma"
     },
     {
       "type": "extra",
       "expected": "",
-      "heard": "maablaq"
+      "heard": "ablaq"
     },
     {
       "type": "different",

@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 68,
-  "transcribed_word_count": 66,
+  "transcribed_word_count": 67,
   "substitutions": 59,
-  "deletions": 2,
+  "deletions": 1,
   "insertions": 0,
-  "error_count": 61,
-  "word_error_rate": 0.8971,
-  "transcript": "Ghermanyegi iske ketiapsizmha? Brenc' kunisizge shu uch keb kerek boladi? Brenc' se, gute margen yana khairlitan. Ikinchse, e fyrshteyen nift yana tshunmadum. Ucinchse, nakh aynmal, bitte yana yana birmarta iltimas. Endesiz aiting, başliq tes gapirde sist tshunmadingis. Kaisi gapna aitesiz? Jawapne izakhge yazing? Kanalge abun e bolin, videoge like basing? Safar aida nemes, Ingles, Rus, Poliak, Japon ve Fransus tilare uzbek tilide. Fajdali bolse saklap kwen.",
+  "error_count": 60,
+  "word_error_rate": 0.8824,
+  "transcript": "Ghermanyegi iske ketyapsizmhe? Brenc' kune sizge shu uch keb kerek buladhe. Brenc' se, gute margen yana khairlitan. Ikinchse, e fyrshteyen nift yana tshunmadhim. Ucinchse, nakh aynmal, bitte yana yana birmarta iltimas. Endesiz aiting, başliq tes gapirde, sist tshunmadhingiz. Khaisi gapna aitesiz. Jawapne izakhge yazing. Kanalge abun e bolin, videoge like basing. Safar aida nemes, Ingles, Rus, Polyak, Japon ve Fransus tilare uzbek tilide. Foidali bolse saqlap kuein.",
   "differences": [
     {
       "type": "different",
@@ -22,7 +22,7 @@
     {
       "type": "different",
       "expected": "ketyapsizmi",
-      "heard": "ketiapsizmha"
+      "heard": "ketyapsizmhe"
     },
     {
       "type": "different",
@@ -32,12 +32,12 @@
     {
       "type": "different",
       "expected": "kuni",
-      "heard": "kunisizge"
+      "heard": "kune"
     },
     {
-      "type": "missing",
+      "type": "different",
       "expected": "sizga",
-      "heard": ""
+      "heard": "sizge"
     },
     {
       "type": "different",
@@ -52,7 +52,7 @@
     {
       "type": "different",
       "expected": "bo'ladi",
-      "heard": "boladi"
+      "heard": "buladhe"
     },
     {
       "type": "different",
@@ -112,7 +112,7 @@
     {
       "type": "different",
       "expected": "tushunmadim",
-      "heard": "tshunmadum"
+      "heard": "tshunmadhim"
     },
     {
       "type": "different",
@@ -172,12 +172,12 @@
     {
       "type": "different",
       "expected": "gapirdi",
-      "heard": "tshunmadingis"
+      "heard": "tshunmadhingiz"
     },
     {
       "type": "different",
       "expected": "siz",
-      "heard": "Kaisi"
+      "heard": "Khaisi"
     },
     {
       "type": "different",
@@ -261,11 +261,6 @@
     },
     {
       "type": "different",
-      "expected": "polyak",
-      "heard": "Poliak"
-    },
-    {
-      "type": "different",
       "expected": "yapon",
       "heard": "Japon"
     },
@@ -297,7 +292,7 @@
     {
       "type": "different",
       "expected": "Foydali",
-      "heard": "Fajdali"
+      "heard": "Foidali"
     },
     {
       "type": "different",
@@ -307,12 +302,12 @@
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "saklap"
+      "heard": "saqlap"
     },
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "kwen"
+      "heard": "kuein"
     }
   ],
   "voice": "d15_safar",

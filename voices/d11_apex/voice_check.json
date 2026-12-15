@@ -1,13 +1,13 @@
 {
   "status": "review",
   "expected_word_count": 68,
-  "transcribed_word_count": 72,
-  "substitutions": 59,
-  "deletions": 0,
-  "insertions": 4,
+  "transcribed_word_count": 74,
+  "substitutions": 55,
+  "deletions": 1,
+  "insertions": 7,
   "error_count": 63,
   "word_error_rate": 0.9265,
-  "transcript": "Nar staplaas ke yakinlashdi. Stopna uzak rakka surasiz me? Bu trader larnin enkub uchraydigan hatası. Staplaas savdadan aldan, savuk bashta qoyladi. Unhe zarar tamange surush rejjana buzadi, kicik zarar kette zarar geaylenadi. Qaida addi, stopna zarar tamange hech kachansur main. Fakat fayda tamange khmae uchun. Kanalge abun e bolin, video ge like basin. Apextradi ir telegramda hambor, apextradi uzbot fayda li bolsa saqlap qoyin. Savda hafli, fakat yukochke tayar mablaq bilan ishlayn.",
+  "transcript": "Nar staplaas ke yakinlashdi. Stopna uzakrakka surasiz me? Bu trader larnin enqup uchraydigan hatası. Staplaas savdadan aldan, savuk bashta qoyladi. Unhe zarar tamange surush rejjane buzadi. Kicik zarar kette zarar geaylenadi. Qaida adi, stopna zarar tamange hech kachansur main. Fakat fayde tamange khmae uchun. Kanalge abun e bolin, video ge like basin. Apextradi ir telegramda ham bar, Apextradi uz bot fayda li bolsa, sakh lab qoyin. Savdoh hafli, fakat yukochke tayorma ablaq belan ishlayn.",
   "differences": [
     {
       "type": "different",
@@ -37,12 +37,7 @@
     {
       "type": "different",
       "expected": "surasizmi",
-      "heard": "uzak"
-    },
-    {
-      "type": "extra",
-      "expected": "",
-      "heard": "rakka"
+      "heard": "uzakrakka"
     },
     {
       "type": "extra",
@@ -67,7 +62,7 @@
     {
       "type": "different",
       "expected": "ko'p",
-      "heard": "enkub"
+      "heard": "enqup"
     },
     {
       "type": "different",
@@ -122,12 +117,12 @@
     {
       "type": "different",
       "expected": "rejani",
-      "heard": "rejjana"
+      "heard": "rejjane"
     },
     {
       "type": "different",
       "expected": "kichik",
-      "heard": "kicik"
+      "heard": "Kicik"
     },
     {
       "type": "different",
@@ -152,7 +147,7 @@
     {
       "type": "different",
       "expected": "oddiy",
-      "heard": "addi"
+      "heard": "adi"
     },
     {
       "type": "different",
@@ -182,7 +177,7 @@
     {
       "type": "different",
       "expected": "foyda",
-      "heard": "fayda"
+      "heard": "fayde"
     },
     {
       "type": "different",
@@ -230,39 +225,34 @@
       "heard": "like"
     },
     {
-      "type": "different",
-      "expected": "Telegramda",
+      "type": "extra",
+      "expected": "",
       "heard": "basin"
     },
     {
-      "type": "different",
-      "expected": "ham",
+      "type": "extra",
+      "expected": "",
       "heard": "Apextradi"
     },
     {
-      "type": "different",
-      "expected": "bor",
+      "type": "extra",
+      "expected": "",
       "heard": "ir"
     },
     {
       "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
       "expected": "Apex",
-      "heard": "telegramda"
+      "heard": "Apextradi"
     },
     {
-      "type": "different",
+      "type": "missing",
       "expected": "Trade",
-      "heard": "hambor"
-    },
-    {
-      "type": "different",
-      "expected": "Uz",
-      "heard": "apextradi"
-    },
-    {
-      "type": "different",
-      "expected": "bot",
-      "heard": "uzbot"
+      "heard": ""
     },
     {
       "type": "different",
@@ -282,46 +272,56 @@
     {
       "type": "different",
       "expected": "qo'ying",
-      "heard": "saqlap"
+      "heard": "sakh"
     },
     {
       "type": "different",
       "expected": "Savdo",
-      "heard": "qoyin"
+      "heard": "lab"
     },
     {
       "type": "different",
       "expected": "xavfli",
-      "heard": "Savda"
+      "heard": "qoyin"
     },
     {
       "type": "different",
       "expected": "faqat",
-      "heard": "hafli"
+      "heard": "Savdoh"
     },
     {
       "type": "different",
       "expected": "yo'qotishga",
-      "heard": "fakat"
+      "heard": "hafli"
     },
     {
       "type": "different",
       "expected": "tayyor",
-      "heard": "yukochke"
+      "heard": "fakat"
     },
     {
       "type": "different",
       "expected": "mablag",
-      "heard": "tayar"
+      "heard": "yukochke"
     },
     {
-      "type": "extra",
-      "expected": "",
-      "heard": "mablaq"
+      "type": "different",
+      "expected": "bilan",
+      "heard": "tayorma"
     },
     {
       "type": "different",
       "expected": "ishlang",
+      "heard": "ablaq"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "belan"
+    },
+    {
+      "type": "extra",
+      "expected": "",
       "heard": "ishlayn"
     }
   ],

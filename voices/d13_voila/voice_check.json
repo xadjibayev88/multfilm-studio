@@ -1,18 +1,18 @@
 {
   "status": "review",
   "expected_word_count": 55,
-  "transcribed_word_count": 51,
-  "substitutions": 48,
-  "deletions": 4,
-  "insertions": 0,
-  "error_count": 52,
-  "word_error_rate": 0.9455,
-  "transcript": "Fransos che bilmai man qandai bulad. Uchita variant, JTEM JENESEPA YAKI BAN NEW. Jawa bingizne izakhe yazing, kein tekshering. Tograse JENESEPA. Soz masos, min bilmai man. JTEM ESESENESEPA MAN. BAN NEW HAIRLITUN. Kanalge abun e bolin, videoge like basing. Vaila ilawasi telegramda ham bar, vaila e bot faydali bolsa saqlap qoying.",
+  "transcribed_word_count": 50,
+  "substitutions": 43,
+  "deletions": 6,
+  "insertions": 1,
+  "error_count": 50,
+  "word_error_rate": 0.9091,
+  "transcript": "Fransus che bilmaiman qanday bulad. Uchita variant, JTM JNSEPAYAQI BAN NEW. Jawabing izne izakhe yazing, kein tekshering. Togris je JNSEPAYAQI. Soz masus min bilmaiman. JTM ESE SENESEVAMAN. BAN NEW HAIRLEETUN. Kanalge abun e bolin videoge like basing. Vaila ila vasu telegramda ham bar, Vaila e bot faydali bolsa saklap qoying.",
   "differences": [
     {
       "type": "different",
       "expected": "Fransuzcha",
-      "heard": "Fransos"
+      "heard": "Fransus"
     },
     {
       "type": "different",
@@ -20,209 +20,199 @@
       "heard": "che"
     },
     {
-      "type": "different",
-      "expected": "qanday",
-      "heard": "bilmai"
+      "type": "extra",
+      "expected": "",
+      "heard": "bilmaiman"
     },
     {
       "type": "different",
       "expected": "bo'ladi",
-      "heard": "man"
-    },
-    {
-      "type": "different",
-      "expected": "Uchta",
-      "heard": "qandai"
-    },
-    {
-      "type": "different",
-      "expected": "variant",
       "heard": "bulad"
     },
     {
       "type": "different",
-      "expected": "je",
+      "expected": "Uchta",
       "heard": "Uchita"
     },
     {
       "type": "different",
+      "expected": "je",
+      "heard": "JTM"
+    },
+    {
+      "type": "different",
       "expected": "tem",
-      "heard": "variant"
+      "heard": "JNSEPAYAQI"
     },
     {
       "type": "different",
       "expected": "je",
-      "heard": "JTEM"
+      "heard": "BAN"
     },
     {
       "type": "different",
       "expected": "ne",
-      "heard": "JENESEPA"
+      "heard": "NEW"
     },
     {
       "type": "different",
       "expected": "se",
-      "heard": "YAKI"
+      "heard": "Jawabing"
     },
     {
       "type": "different",
       "expected": "pa",
-      "heard": "BAN"
+      "heard": "izne"
     },
     {
       "type": "different",
       "expected": "yoki",
-      "heard": "NEW"
-    },
-    {
-      "type": "different",
-      "expected": "bon",
-      "heard": "Jawa"
-    },
-    {
-      "type": "different",
-      "expected": "nyui",
-      "heard": "bingizne"
-    },
-    {
-      "type": "different",
-      "expected": "Javobingizni",
       "heard": "izakhe"
     },
     {
       "type": "different",
-      "expected": "izohga",
+      "expected": "bon",
       "heard": "yazing"
     },
     {
       "type": "different",
-      "expected": "yozing",
+      "expected": "nyui",
       "heard": "kein"
     },
     {
       "type": "different",
-      "expected": "keyin",
+      "expected": "Javobingizni",
       "heard": "tekshering"
     },
     {
       "type": "different",
+      "expected": "izohga",
+      "heard": "Togris"
+    },
+    {
+      "type": "missing",
+      "expected": "yozing",
+      "heard": ""
+    },
+    {
+      "type": "missing",
+      "expected": "keyin",
+      "heard": ""
+    },
+    {
+      "type": "missing",
       "expected": "tekshiring",
-      "heard": "Tograse"
+      "heard": ""
     },
     {
-      "type": "different",
+      "type": "missing",
       "expected": "To'g'risi",
-      "heard": "JENESEPA"
-    },
-    {
-      "type": "different",
-      "expected": "je",
-      "heard": "Soz"
+      "heard": ""
     },
     {
       "type": "different",
       "expected": "ne",
-      "heard": "masos"
+      "heard": "JNSEPAYAQI"
     },
     {
       "type": "different",
       "expected": "se",
-      "heard": "min"
+      "heard": "Soz"
     },
     {
       "type": "different",
       "expected": "pa",
-      "heard": "bilmai"
+      "heard": "masus"
     },
     {
       "type": "different",
       "expected": "So'zma-so'z",
-      "heard": "man"
+      "heard": "min"
     },
     {
       "type": "different",
       "expected": "men",
-      "heard": "JTEM"
+      "heard": "bilmaiman"
     },
     {
       "type": "different",
       "expected": "bilmayman",
-      "heard": "ESESENESEPA"
+      "heard": "JTM"
     },
     {
       "type": "different",
       "expected": "Je",
-      "heard": "MAN"
+      "heard": "ESE"
     },
     {
       "type": "different",
       "expected": "tem",
-      "heard": "BAN"
+      "heard": "SENESEVAMAN"
     },
     {
       "type": "different",
       "expected": "esa",
-      "heard": "NEW"
+      "heard": "BAN"
     },
     {
       "type": "different",
       "expected": "seni",
-      "heard": "HAIRLITUN"
+      "heard": "NEW"
     },
     {
       "type": "different",
       "expected": "sevaman",
-      "heard": "Kanalge"
+      "heard": "HAIRLEETUN"
     },
     {
       "type": "different",
       "expected": "Bon",
-      "heard": "abun"
+      "heard": "Kanalge"
     },
     {
       "type": "different",
       "expected": "nyui",
-      "heard": "e"
+      "heard": "abun"
     },
     {
       "type": "different",
       "expected": "xayrli",
-      "heard": "bolin"
+      "heard": "e"
     },
     {
       "type": "different",
       "expected": "tun",
-      "heard": "videoge"
+      "heard": "bolin"
     },
     {
       "type": "different",
       "expected": "Kanalga",
-      "heard": "like"
+      "heard": "videoge"
     },
     {
       "type": "different",
       "expected": "obuna",
-      "heard": "basing"
+      "heard": "like"
     },
     {
       "type": "different",
       "expected": "bo'ling",
-      "heard": "Vaila"
+      "heard": "basing"
     },
     {
       "type": "different",
       "expected": "videoga",
-      "heard": "ilawasi"
+      "heard": "Vaila"
     },
     {
-      "type": "missing",
+      "type": "different",
       "expected": "layk",
-      "heard": ""
+      "heard": "ila"
     },
     {
-      "type": "missing",
+      "type": "different",
       "expected": "bosing",
-      "heard": ""
+      "heard": "vasu"
     },
     {
       "type": "missing",
@@ -242,7 +232,7 @@
     {
       "type": "different",
       "expected": "Voila",
-      "heard": "vaila"
+      "heard": "Vaila"
     },
     {
       "type": "different",
@@ -262,7 +252,7 @@
     {
       "type": "different",
       "expected": "saqlab",
-      "heard": "saqlap"
+      "heard": "saklap"
     },
     {
       "type": "different",
