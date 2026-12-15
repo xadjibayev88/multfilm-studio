@@ -1,0 +1,269 @@
+{
+  "status": "review",
+  "expected_word_count": 58,
+  "transcribed_word_count": 54,
+  "substitutions": 44,
+  "deletions": 5,
+  "insertions": 1,
+  "error_count": 50,
+  "word_error_rate": 0.8621,
+  "transcript": "kareya de dokaungi kirdingis nafna kanda isoraisis iga almayya yana bu kanche iga bu almayya isa kanche satu chaytadi manvanyya yana on minvan endisiz aiting iga almayya naman angledad bu nima yaki bu kanche jawabne izahke yazing kanalge abune bolin videoge like basing gataap telegramda ham bar gataapet uz bat faydali bolse saqlab koing",
+  "differences": [
+    {
+      "type": "different",
+      "expected": "Koreyada",
+      "heard": "kareya"
+    },
+    {
+      "type": "different",
+      "expected": "do'konga",
+      "heard": "de"
+    },
+    {
+      "type": "different",
+      "expected": "kirdingiz",
+      "heard": "dokaungi"
+    },
+    {
+      "type": "different",
+      "expected": "Narxni",
+      "heard": "kirdingis"
+    },
+    {
+      "type": "different",
+      "expected": "qanday",
+      "heard": "nafna"
+    },
+    {
+      "type": "different",
+      "expected": "so'raysiz",
+      "heard": "kanda"
+    },
+    {
+      "type": "different",
+      "expected": "Igo",
+      "heard": "isoraisis"
+    },
+    {
+      "type": "different",
+      "expected": "olmayeyo",
+      "heard": "iga"
+    },
+    {
+      "type": "different",
+      "expected": "Ya'ni",
+      "heard": "almayya"
+    },
+    {
+      "type": "extra",
+      "expected": "",
+      "heard": "yana"
+    },
+    {
+      "type": "different",
+      "expected": "qancha",
+      "heard": "kanche"
+    },
+    {
+      "type": "different",
+      "expected": "Igo",
+      "heard": "iga"
+    },
+    {
+      "type": "different",
+      "expected": "olmayeyo",
+      "heard": "almayya"
+    },
+    {
+      "type": "different",
+      "expected": "esa",
+      "heard": "isa"
+    },
+    {
+      "type": "different",
+      "expected": "qancha",
+      "heard": "kanche"
+    },
+    {
+      "type": "different",
+      "expected": "Sotuvchi",
+      "heard": "satu"
+    },
+    {
+      "type": "different",
+      "expected": "aytadi",
+      "heard": "chaytadi"
+    },
+    {
+      "type": "different",
+      "expected": "man",
+      "heard": "manvanyya"
+    },
+    {
+      "type": "different",
+      "expected": "voniyeyo",
+      "heard": "yana"
+    },
+    {
+      "type": "different",
+      "expected": "Ya'ni",
+      "heard": "on"
+    },
+    {
+      "type": "different",
+      "expected": "o'n",
+      "heard": "minvan"
+    },
+    {
+      "type": "different",
+      "expected": "ming",
+      "heard": "endisiz"
+    },
+    {
+      "type": "different",
+      "expected": "von",
+      "heard": "aiting"
+    },
+    {
+      "type": "different",
+      "expected": "Endi",
+      "heard": "iga"
+    },
+    {
+      "type": "different",
+      "expected": "siz",
+      "heard": "almayya"
+    },
+    {
+      "type": "different",
+      "expected": "ayting",
+      "heard": "naman"
+    },
+    {
+      "type": "different",
+      "expected": "igo",
+      "heard": "angledad"
+    },
+    {
+      "type": "missing",
+      "expected": "olmayeyo",
+      "heard": ""
+    },
+    {
+      "type": "missing",
+      "expected": "nimani",
+      "heard": ""
+    },
+    {
+      "type": "missing",
+      "expected": "anglatadi",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "yoki",
+      "heard": "yaki"
+    },
+    {
+      "type": "different",
+      "expected": "qancha",
+      "heard": "kanche"
+    },
+    {
+      "type": "different",
+      "expected": "Javobni",
+      "heard": "jawabne"
+    },
+    {
+      "type": "different",
+      "expected": "izohga",
+      "heard": "izahke"
+    },
+    {
+      "type": "different",
+      "expected": "yozing",
+      "heard": "yazing"
+    },
+    {
+      "type": "different",
+      "expected": "Kanalga",
+      "heard": "kanalge"
+    },
+    {
+      "type": "different",
+      "expected": "obuna",
+      "heard": "abune"
+    },
+    {
+      "type": "different",
+      "expected": "bo'ling",
+      "heard": "bolin"
+    },
+    {
+      "type": "different",
+      "expected": "videoga",
+      "heard": "videoge"
+    },
+    {
+      "type": "different",
+      "expected": "layk",
+      "heard": "like"
+    },
+    {
+      "type": "different",
+      "expected": "bosing",
+      "heard": "basing"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
+      "heard": "gataap"
+    },
+    {
+      "type": "missing",
+      "expected": "Topic",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "bor",
+      "heard": "bar"
+    },
+    {
+      "type": "different",
+      "expected": "Go",
+      "heard": "gataapet"
+    },
+    {
+      "type": "missing",
+      "expected": "Topic",
+      "heard": ""
+    },
+    {
+      "type": "different",
+      "expected": "bot",
+      "heard": "bat"
+    },
+    {
+      "type": "different",
+      "expected": "Foydali",
+      "heard": "faydali"
+    },
+    {
+      "type": "different",
+      "expected": "bo'lsa",
+      "heard": "bolse"
+    },
+    {
+      "type": "different",
+      "expected": "qo'ying",
+      "heard": "koing"
+    }
+  ],
+  "voice": "d15_gotopic",
+  "script": "script.txt",
+  "audio": "voice.mp3",
+  "model": "small",
+  "language": "uz",
+  "note": "Differences are review flags; Whisper may also misrecognize speech."
+}
